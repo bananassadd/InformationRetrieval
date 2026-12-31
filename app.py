@@ -226,7 +226,6 @@ if query_input and (from_arabic or su.tokenize(query_input)):
     # Render result cards
     for rank, d in enumerate(ranked, 1):
         link = engine.links[d]
-        st.write("DEBUG LINK:", repr(link))
         words = [w for w in qs.tokens if w not in STOPWORDS] or qs.tokens
         snippet = su.highlight(su.make_snippet(engine.documents[d], words), words)
         direction, change = rank_change(rank, other_rank[d], other_name)
