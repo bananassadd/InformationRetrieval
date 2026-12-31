@@ -87,7 +87,10 @@ def paragraph(x):
         return
     caption = text.startswith(("Table ", "Figure ")) and name in ("SM", "T1")
     word = {"H1": "Title", "H2": "Heading 1", "H3": "Heading 2"}.get(name, "Caption" if caption else "Normal")
-    runs(doc.add_paragraph(style=word), x.frags, 9.5 if name == "SM" and not caption else None)
+    p = doc.add_paragraph(style=word)
+    if name == "KEEP":
+        p.paragraph_format.keep_with_next = True
+    runs(p, x.frags, 9.5 if name == "SM" and not caption else None)
 
 
 def table(x):

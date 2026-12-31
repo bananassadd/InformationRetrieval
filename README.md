@@ -39,7 +39,7 @@ on some queries, mostly by trusting title matches too much. See [phase2_report.p
 | **Picture search** (`bonus/images.py`, CLIP + captions) | Search `confusion matrix` or `attention heatmap`, turn on **Show figures** | Precision@5 0.46 on 14 picture queries, against 0.33 for captions only and 0.39 for looks only; the differences are not significant |
 
 All switches are off by default, so the fusion / learned comparison is not affected.
-Details and failures: section 9 of the report. To re-run, outside Docker: `python -m bonus.evaluate` (downloads a 470 MB comparison model).
+Details and failures: section 7 of the report, and section 9 of the longer [detailed version](docs/phase2_report_detailed.pdf). To re-run, outside Docker: `python -m bonus.evaluate` (downloads a 470 MB comparison model).
 Picture search: `python download_pdfs.py` (30 min), `python -m bonus.figures`, `python -m bonus.images` rebuild `figures/`; `python -m bonus.evaluate_images` repeats the evaluation.
 The figures belong to the papers' authors; each one is shown with its caption and a link to its paper.
 Tests: `python test_ltr.py`, `python test_bonus.py`, `python test_app.py`.
