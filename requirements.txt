@@ -9,3 +9,5 @@ PyMuPDF
 requests
 reportlab
 matplotlib
+scikit-learn
+lightgbm

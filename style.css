@@ -429,3 +429,39 @@ div[data-testid="stPills"] button[aria-checked="true"] * {
     -webkit-text-fill-color: #FFFFFF !important;
     font-weight: 700 !important;
 }
+
+/* Phase 2: rank-change and relevance badges, evaluation note, feature explanation */
+.badge-change, .badge-truth {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    margin-right: 0.35rem;
+    border: 1px solid #E2A4B6;
+    color: #7A5361;
+    background-color: #FFFFFF;
+}
+.badge-change.up { color: #1B6B3A; border-color: #9CCBAE; background-color: #EFF8F2; }
+.badge-change.down { color: #9A3412; border-color: #E8B79C; background-color: #FDF3EC; }
+.badge-truth.g2 { color: #FFFFFF; border-color: #1B6B3A; background-color: #1B6B3A; }
+.badge-truth.g1 { color: #1B6B3A; border-color: #1B6B3A; }
+.badge-truth.g0 { color: #FFFFFF; border-color: #9A3412; background-color: #9A3412; }
+.truth-note {
+    font-size: 0.88rem;
+    color: #4A2F39;
+    background-color: #FDF6F8;
+    border: 1px solid #E2A4B6;
+    border-radius: 12px;
+    padding: 0.6rem 0.9rem;
+    margin-bottom: 1rem;
+}
+.why-row { display: grid; grid-template-columns: 1fr 34% 3.2rem; gap: 0.8rem; align-items: center; margin-bottom: 0.6rem; }
+.why-text { font-size: 0.85rem; line-height: 1.35; color: #2D2025; }
+.why-text span { color: #7A5361; }
+.why-track { height: 0.7rem; background-color: #F4E3E8; border-radius: 4px; }
+.why-bar { height: 100%; border-radius: 4px; }
+.why-bar.plus { background-color: #1B6B3A; }
+.why-bar.minus { background-color: #C2410C; }
+.why-num { font-size: 0.85rem; font-variant-numeric: tabular-nums; text-align: right; color: #2D2025; }
+.why-foot { font-size: 0.8rem; color: #7A5361; margin-top: 0.4rem; }

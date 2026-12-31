@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q01",
+    "type": "keyword",
+    "query": "low-resource named entity recognition",
+    "need": "NER for languages or domains with little annotated data.",
+    "challenge": "100 papers match 'named entity recognition', so the ranking depends entirely on 'low-resource'. Many relevant papers never say it: they just name the language (Nepali, Tshivenda, Kazakh).",
+    "relevant": 37,
+    "highly_relevant": 22
+  },
+  {
+    "id": "q02",
+    "type": "keyword",
+    "query": "twitter sentiment analysis",
+    "need": "Sentiment classification of tweets.",
+    "challenge": "All 98 sentiment papers match two of the three words. Survey papers mention Twitter often in passing, and some tweet papers write 'tweets' or 'microblog' instead of 'Twitter'.",
+    "relevant": 31,
+    "highly_relevant": 19
+  },
+  {
+    "id": "q03",
+    "type": "keyword",
+    "query": "machine translation evaluation",
+    "need": "Papers about how to judge MT quality: metrics, human evaluation, quality estimation, test suites.",
+    "challenge": "Every MT paper has an evaluation section, so all query words occur in nearly all 99 MT papers. The need is evaluation as the topic, not as a section.",
+    "relevant": 26,
+    "highly_relevant": 20
+  },
+  {
+    "id": "q04",
+    "type": "keyword",
+    "query": "dialogue meeting summarization",
+    "need": "Summarising conversations: dialogues, meetings, calls, threads.",
+    "challenge": "Vocabulary mismatch: relevant papers say dialog, dialogue, conversation, meeting or thread, and rarely use two of these together.",
+    "relevant": 21,
+    "highly_relevant": 15
+  },
+  {
+    "id": "q05",
+    "type": "keyword",
+    "query": "extractive multi-document summarization",
+    "need": "Sentence-selection summarisation and summarising several documents at once.",
+    "challenge": "'multi-document' is tokenised as one hyphenated word, so 'multidocument' or 'multiple documents' do not match; 'extractive' is also mentioned as contrast in abstractive papers.",
+    "relevant": 35,
+    "highly_relevant": 16
+  },
+  {
+    "id": "q06",
+    "type": "natural-language",
+    "query": "How can we translate languages that have very little parallel training data?",
+    "need": "MT with scarce parallel data: transfer, back-translation, pivoting, zero-resource MT.",
+    "challenge": "The papers call this 'low-resource', a term the question never uses. Function words (how, can, we, that, have) add BM25 noise on full texts.",
+    "relevant": 25,
+    "highly_relevant": 15
+  },
+  {
+    "id": "q07",
+    "type": "natural-language",
+    "query": "How well do large language models like ChatGPT handle language processing tasks?",
+    "need": "Papers that apply or evaluate LLMs (GPT-3.5/4, ChatGPT, open LLMs) on any NLP task.",
+    "challenge": "The need cuts across all five sub-topics, and 'language', 'models', 'processing' and 'tasks' occur in almost every cs.CL paper.",
+    "relevant": 52,
+    "highly_relevant": 33
+  },
+  {
+    "id": "q08",
+    "type": "natural-language",
+    "query": "Which datasets were created for languages other than English?",
+    "need": "Papers that introduce a dataset or corpus in a non-English language.",
+    "challenge": "Relevant papers name a language (Korean, Hebrew, Kazakh) instead of saying 'other than English', and the word 'English' pulls in the wrong papers. Neither retriever handles the negation.",
+    "relevant": 55,
+    "highly_relevant": 34
+  },
+  {
+    "id": "q09",
+    "type": "natural-language",
+    "query": "How can a model learn a task from only a few labelled examples or none at all?",
+    "need": "Few-shot, zero-shot and other learning without (many) labels, in any task.",
+    "challenge": "A paraphrase of 'few-shot / zero-shot' that contains neither term, so BM25 sees only generic words (model, learn, task, examples).",
+    "relevant": 38,
+    "highly_relevant": 17
+  },
+  {
+    "id": "q10",
+    "type": "natural-language",
+    "query": "How can a system write a summary in its own words instead of copying sentences?",
+    "need": "Abstractive summarisation.",
+    "challenge": "Describes 'abstractive' without using the word, and 'copying sentences' describes the opposite (extractive) approach.",
+    "relevant": 43,
+    "highly_relevant": 23
+  },
+  {
+    "id": "q11",
+    "type": "ambiguous",
+    "query": "MSA",
+    "need": "Both field meanings count: multimodal sentiment analysis, and Modern Standard Arabic / Arabic NLP.",
+    "challenge": "Overloaded acronym with two unrelated meanings in cs.CL. It is not in our abbreviation list, and three bare letters give the dense model little to go on.",
+    "relevant": 24,
+    "highly_relevant": 15
+  },
+  {
+    "id": "q12",
+    "type": "ambiguous",
+    "query": "KB",
+    "need": "Use of a structured knowledge base or knowledge graph (DBpedia, Freebase, ontologies).",
+    "challenge": "KB also means kilobyte and appears in model names (KB-BERT). It is expanded to 'knowledge base', but many relevant papers say knowledge graph, linked data or ontology.",
+    "relevant": 26,
+    "highly_relevant": 16
+  },
+  {
+    "id": "q13",
+    "type": "ambiguous",
+    "query": "CRF",
+    "need": "Conditional random fields as part of the proposed or evaluated system.",
+    "challenge": "Also 'case report form' in clinical text. One token, not expanded, and present in nearly every NER related-work section, so occurrence does not imply relevance.",
+    "relevant": 44,
+    "highly_relevant": 22
+  },
+  {
+    "id": "q14",
+    "type": "ambiguous",
+    "query": "speech",
+    "need": "Spoken language and audio: speech translation, meetings, audio QA, transcripts.",
+    "challenge": "Three senses compete: spoken audio (wanted), 'part-of-speech' tagging and 'hate speech'. 'Spoken languages' in sign-language papers is a further trap.",
+    "relevant": 25,
+    "highly_relevant": 15
+  },
+  {
+    "id": "q15",
+    "type": "ambiguous",
+    "query": "IR",
+    "need": "Information retrieval as a component: passage retrieval, RAG, cross-language IR, answer ranking.",
+    "challenge": "Two letters that also occur in e-mail domains and affiliations. The expansion 'information retrieval' is boilerplate in NER introductions ('NER is useful for information retrieval').",
+    "relevant": 30,
+    "highly_relevant": 13
+  },
+  {
+    "id": "q16",
+    "type": "noisy",
+    "query": "sentimant anaylsis in diffrent langauges",
+    "need": "Sentiment analysis for non-English or multiple languages.",
+    "challenge": "Four of five words are misspelled. After correction, 'different languages' is still vague, while relevant papers name one language (Persian, Turkish, Bambara).",
+    "relevant": 36,
+    "highly_relevant": 32
+  },
+  {
+    "id": "q17",
+    "type": "noisy",
+    "query": "biomedcal and clincal txt procesing",
+    "need": "Any NLP task on biomedical, clinical or health text.",
+    "challenge": "Three typos plus the SMS abbreviation 'txt', which the corrector does not repair. The need spans four sub-topics.",
+    "relevant": 26,
+    "highly_relevant": 18
+  },
+  {
+    "id": "q18",
+    "type": "noisy",
+    "query": "litrature survay and reveiw papers",
+    "need": "Survey and review articles on any topic.",
+    "challenge": "Asks for a document type, not a topic. 'review' also means product/movie review in sentiment papers, and every paper has a literature section.",
+    "relevant": 35,
+    "highly_relevant": 30
+  },
+  {
+    "id": "q19",
+    "type": "noisy",
+    "query": "domian adaptaion and transfr lerning",
+    "need": "Domain adaptation and transfer learning in any task.",
+    "challenge": "Every content word is misspelled. If correction fails nothing matches; after it succeeds, 'learning' and 'domain' are still frequent words.",
+    "relevant": 43,
+    "highly_relevant": 20
+  },
+  {
+    "id": "q20",
+    "type": "noisy",
+    "query": "vizual questoin anwsering with imges and vidoes",
+    "need": "Question answering over images, videos or visual documents.",
+    "challenge": "Five typos. After correction the query mixes the two terms papers use separately (visual QA, video QA), and 'images' and 'videos' pull in multimodal translation and sentiment.",
+    "relevant": 23,
+    "highly_relevant": 20
+  }
+]

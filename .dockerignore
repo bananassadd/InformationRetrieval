@@ -1,0 +1,11 @@
+.git
+.claude
+__pycache__
+*.pyc
+venv
+embeddings_cache_*.npy
+our_arxiv_corpus.csv
+*.pdf
+*.docx
+*.png
+ai-logs

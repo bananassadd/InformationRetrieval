@@ -1,0 +1,9 @@
+# Runtime only. Data collection and reports need requirements.txt.
+streamlit==1.66.1
+pandas==3.1.1
+numpy==2.5.4
+rank_bm25==0.2.2
+sentence-transformers==6.2.0
+pyspellchecker==0.9.1
+scikit-learn==1.9.1
+lightgbm==4.7.0

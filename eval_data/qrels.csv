@@ -1,0 +1,676 @@
+query_id,arxiv_id,grade,sub_topic,title
+q01,http://arxiv.org/abs/2303.09306v2,2,Named Entity Recognition,BanglaCoNER: Towards Robust Bangla Complex Named Entity Recognition
+q01,http://arxiv.org/abs/2206.07318v1,2,Named Entity Recognition,CMNEROne at SemEval-2022 Task 11: Code-Mixed Named Entity Recognition by leveraging multilingual data
+q01,http://arxiv.org/abs/1405.7397v1,2,Named Entity Recognition,An HMM Based Named Entity Recognition System for Indian Languages: The JU System at ICON 2013
+q01,http://arxiv.org/abs/2005.01866v1,2,Named Entity Recognition,Soft Gazetteers for Low-Resource Named Entity Recognition
+q01,http://arxiv.org/abs/2105.00810v1,2,Named Entity Recognition,NaijaNER : Comprehensive Named Entity Recognition for 5 Nigerian Languages
+q01,http://arxiv.org/abs/1407.2918v1,2,Named Entity Recognition,A Survey of Named Entity Recognition in Assamese and other Indian Languages
+q01,http://arxiv.org/abs/1810.08699v1,2,Named Entity Recognition,pioNER: Datasets and Baselines for Armenian Named Entity Recognition
+q01,http://arxiv.org/abs/2203.14738v1,2,Named Entity Recognition,Using Domain Knowledge for Low Resource Named Entity Recognition
+q01,http://arxiv.org/abs/2111.13419v2,2,Named Entity Recognition,KazNERD: Kazakh Named Entity Recognition Dataset
+q01,http://arxiv.org/abs/2401.17206v1,2,Named Entity Recognition,Gazetteer-Enhanced Bangla Named Entity Recognition with BanglaBERT Semantic Embeddings K-Means-Infused CRF Model
+q01,http://arxiv.org/abs/1908.05828v1,2,Named Entity Recognition,Named Entity Recognition for Nepali Language
+q01,http://arxiv.org/abs/2211.03039v1,2,Named Entity Recognition,Prompt-based Text Entailment for Low-Resource Named Entity Recognition
+q01,http://arxiv.org/abs/2208.06957v2,2,Named Entity Recognition,Syntax-driven Data Augmentation for Named Entity Recognition
+q01,http://arxiv.org/abs/2007.13626v2,2,Named Entity Recognition,Neural Named Entity Recognition for Kazakh
+q01,http://arxiv.org/abs/2405.04829v2,2,Named Entity Recognition,Fine-tuning Pre-trained Named Entity Recognition Models For Indian Languages
+q01,http://arxiv.org/abs/2304.03952v1,2,Named Entity Recognition,MphayaNER: Named Entity Recognition for Tshivenda
+q01,http://arxiv.org/abs/2204.06029v1,2,Named Entity Recognition,L3Cube-MahaNER: A Marathi Named Entity Recognition Dataset and BERT models
+q01,http://arxiv.org/abs/2311.07161v1,2,Named Entity Recognition,Developing a Named Entity Recognition Dataset for Tagalog
+q01,http://arxiv.org/abs/1911.09812v1,2,Named Entity Recognition,Zero-Resource Cross-Lingual Named Entity Recognition
+q01,http://arxiv.org/abs/1906.07592v1,2,Named Entity Recognition,Towards Robust Named Entity Recognition for Historic German
+q01,http://arxiv.org/abs/2501.18750v1,2,Named Entity Recognition,Revisiting Projection-based Data Transfer for Cross-Lingual Named Entity Recognition in Low-Resource Languages
+q01,http://arxiv.org/abs/1911.06161v2,2,Named Entity Recognition,Enhanced Meta-Learning for Cross-lingual Named Entity Recognition with Minimal Resources
+q01,http://arxiv.org/abs/2003.08875v1,1,Named Entity Recognition,Beheshti-NER: Persian Named Entity Recognition Using BERT
+q01,http://arxiv.org/abs/1706.00506v1,1,Named Entity Recognition,Morphological Embeddings for Named Entity Recognition in Morphologically Rich Languages
+q01,http://arxiv.org/abs/2008.10570v1,1,Named Entity Recognition,Example-Based Named Entity Recognition
+q01,http://arxiv.org/abs/2510.04001v1,1,Named Entity Recognition,Named Entity Recognition in COVID-19 tweets with Entity Knowledge Augmentation
+q01,http://arxiv.org/abs/2310.19055v2,1,Named Entity Recognition,A Few-Shot Learning Focused Survey on Recent Named Entity Recognition and Relation Classification Methods
+q01,http://arxiv.org/abs/2412.02228v1,1,Named Entity Recognition,BANER: Boundary-Aware LLMs for Few-Shot Named Entity Recognition
+q01,http://arxiv.org/abs/2406.12779v1,1,Named Entity Recognition,Composited-Nested-Learning with Data Augmentation for Nested Named Entity Recognition
+q01,http://arxiv.org/abs/2608.00984v1,1,Named Entity Recognition,Unsupervised Multidomain Approaches to Named Entity Recognition with Small Datasets
+q01,http://arxiv.org/abs/2402.18209v1,1,Named Entity Recognition,DANSK and DaCy 2.6.0: Domain Generalization of Danish Named Entity Recognition
+q01,http://arxiv.org/abs/1812.06158v1,1,Named Entity Recognition,Few-shot classification in Named Entity Recognition Task
+q01,http://arxiv.org/abs/2404.09405v2,1,Named Entity Recognition,Few-shot Name Entity Recognition on StackOverflow
+q01,http://arxiv.org/abs/1610.09914v1,1,Named Entity Recognition,Named Entity Recognition for Novel Types by Transfer Learning
+q01,http://arxiv.org/abs/2201.09997v1,1,Named Entity Recognition,"Razmecheno: Named Entity Recognition from Digital Archive of Diaries ""Prozhito"""
+q01,http://arxiv.org/abs/2504.21016v2,1,Named Entity Recognition,Nested Named-Entity Recognition on Vietnamese COVID-19: Dataset and Experiments
+q01,http://arxiv.org/abs/1409.8008v1,1,Named Entity Recognition,CRF-based Named Entity Recognition @ICON 2013
+q02,http://arxiv.org/abs/2109.13725v1,2,Sentiment Analysis,Sentiment Analysis in Twitter for Macedonian
+q02,http://arxiv.org/abs/1912.06806v1,2,Sentiment Analysis,SemEval-2013 Task 2: Sentiment Analysis in Twitter
+q02,http://arxiv.org/abs/1912.02387v1,2,Sentiment Analysis,SemEval-2015 Task 10: Sentiment Analysis in Twitter
+q02,http://arxiv.org/abs/1912.02990v1,2,Sentiment Analysis,SemEval-2014 Task 9: Sentiment Analysis in Twitter
+q02,http://arxiv.org/abs/2206.05042v1,2,Sentiment Analysis,Sentiment analysis on electricity twitter posts
+q02,http://arxiv.org/abs/2206.06935v1,2,Sentiment Analysis,OSN Dashboard Tool For Sentiment Analysis
+q02,http://arxiv.org/abs/1912.00741v1,2,Sentiment Analysis,SemEval-2017 Task 4: Sentiment Analysis in Twitter
+q02,http://arxiv.org/abs/1912.01973v1,2,Sentiment Analysis,SemEval-2016 Task 4: Sentiment Analysis in Twitter
+q02,http://arxiv.org/abs/1710.01492v1,2,Sentiment Analysis,Semantic Sentiment Analysis of Twitter Data
+q02,http://arxiv.org/abs/2604.25392v1,2,Sentiment Analysis,Benchmarking PyCaret AutoML Against IndoBERT Fine-Tuning for Sentiment Analysis on Indonesian IKN Twitter Data
+q02,http://arxiv.org/abs/1906.01830v1,2,Sentiment Analysis,ArSentD-LEV: A Multi-Topic Corpus for Target-based Sentiment Analysis in Arabic Levantine Tweets
+q02,http://arxiv.org/abs/1507.00955v3,2,Sentiment Analysis,"Twitter Sentiment Analysis: Lexicon Method, Machine Learning Method and Their Combination"
+q02,http://arxiv.org/abs/1908.00321v1,2,Sentiment Analysis,Sentiment Analysis at SEPLN (TASS)-2019: Sentiment Analysis at Tweet level using Deep Learning
+q02,http://arxiv.org/abs/1410.2265v1,2,Sentiment Analysis,"A Scalable, Lexicon Based Technique for Sentiment Analysis"
+q02,http://arxiv.org/abs/2509.24080v1,2,Sentiment Analysis,Ensembling Multilingual Transformers for Robust Sentiment Analysis of Tweets
+q02,http://arxiv.org/abs/1807.07752v1,2,Sentiment Analysis,Twitter Sentiment Analysis System
+q02,http://arxiv.org/abs/2403.06060v1,2,Sentiment Analysis,Ensemble Language Models for Multilingual Sentiment Analysis
+q02,http://arxiv.org/abs/2212.01791v1,2,Sentiment Analysis,An LSTM model for Twitter Sentiment Analysis
+q02,http://arxiv.org/abs/2301.02521v1,2,Sentiment Analysis,SAIDS: A Novel Approach for Sentiment Analysis Informed of Dialect and Sarcasm
+q02,http://arxiv.org/abs/1802.05737v1,1,Sentiment Analysis,JU_KS@SAIL_CodeMixed-2017: Sentiment Analysis for Indian Code Mixed Social Media Texts
+q02,http://arxiv.org/abs/1710.04203v1,1,Sentiment Analysis,Crowdsourcing for Beyond Polarity Sentiment Analysis A Pure Emotion Lexicon
+q02,http://arxiv.org/abs/2308.10783v2,1,Sentiment Analysis,Zero- and Few-Shot Prompting with LLMs: A Comparative Study with Fine-tuned Models for Bangla Sentiment Analysis
+q02,http://arxiv.org/abs/2605.07793v1,1,Sentiment Analysis,Hybrid TF--IDF Logistic Regression and MLP Neural Baseline for Indonesian Three-Class Sentiment Analysis on Social Media Text
+q02,http://arxiv.org/abs/1912.11973v2,1,Sentiment Analysis,Language Independent Sentiment Analysis
+q02,http://arxiv.org/abs/2311.01876v1,1,Sentiment Analysis,Sentiment Analysis through LLM Negotiations
+q02,http://arxiv.org/abs/2304.04703v1,1,Sentiment Analysis,Transfer Learning for Low-Resource Sentiment Analysis
+q02,http://arxiv.org/abs/2306.17177v1,1,Sentiment Analysis,Leveraging ChatGPT As Text Annotation Tool For Sentiment Analysis
+q02,http://arxiv.org/abs/2112.03213v1,1,Sentiment Analysis,Zero-shot hashtag segmentation for multilingual sentiment analysis
+q02,http://arxiv.org/abs/2412.05964v1,1,Sentiment Analysis,A Cross-Validation Study of Turkish Sentiment Analysis Datasets and Tools
+q02,http://arxiv.org/abs/2006.00210v1,1,Sentiment Analysis,A Sentiment Analysis Dataset for Code-Mixed Malayalam-English
+q02,http://arxiv.org/abs/1901.04787v2,1,Named Entity Recognition,A Tweet Dataset Annotated for Named Entity Recognition and Stance Detection
+q03,http://arxiv.org/abs/1710.01504v1,2,Machine Translation,Discourse Structure in Machine Translation Evaluation
+q03,http://arxiv.org/abs/1802.01451v1,2,Machine Translation,Quantitative Fine-Grained Human Evaluation of Machine Translation Systems: a Case Study on English to Croatian
+q03,http://arxiv.org/abs/1912.03135v1,2,Machine Translation,Pairwise Neural Machine Translation Evaluation
+q03,http://arxiv.org/abs/1912.02998v1,2,Machine Translation,Machine Translation Evaluation Meets Community Question Answering
+q03,http://arxiv.org/abs/2509.20287v1,2,Machine Translation,Feeding Two Birds or Favoring One? Adequacy-Fluency Tradeoffs in Evaluation and Meta-Evaluation of Machine Translation
+q03,http://arxiv.org/abs/2609.14795v1,2,Machine Translation,Mind Which Bird You Favour: Parameterizing Adequacy-Fluency Balance in Meta-Evaluation of Machine Translation
+q03,http://arxiv.org/abs/1911.12547v1,2,Machine Translation,DiscoTK: Using Discourse Structure for Machine Translation Evaluation
+q03,http://arxiv.org/abs/2609.17956v3,2,Machine Translation,TACTICS: Taxonomy-Aware Intelligent Corpus Sampling for Machine Translation
+q03,http://arxiv.org/abs/2109.07242v1,2,Machine Translation,Regressive Ensemble for Machine Translation Quality Evaluation
+q03,http://arxiv.org/abs/2010.06359v2,2,Machine Translation,Fine-grained linguistic evaluation for state-of-the-art Machine Translation
+q03,http://arxiv.org/abs/1710.02095v1,2,Machine Translation,Machine Translation Evaluation with Neural Networks
+q03,http://arxiv.org/abs/2005.05738v1,2,Machine Translation,Reassessing Claims of Human Parity and Super-Human Performance in Machine Translation at WMT 2019
+q03,http://arxiv.org/abs/1809.00315v1,2,Machine Translation,Exploring Gap Filling as a Cheaper Alternative to Reading Comprehension Questionnaires when Evaluating Machine Translation for Gisting
+q03,http://arxiv.org/abs/2609.21490v1,2,Machine Translation,Benchmarking Gender Bias in Machine Translation Evaluation Metrics across Occupations
+q03,http://arxiv.org/abs/2006.08297v1,2,Machine Translation,Fine-grained Human Evaluation of Transformer and Recurrent Approaches to Neural Machine Translation for English-to-Chinese
+q03,http://arxiv.org/abs/1811.02510v1,2,Machine Translation,UAlacant machine translation quality estimation at WMT 2018: a simple approach using phrase tables and feed-forward neural networks
+q03,http://arxiv.org/abs/0910.1868v1,2,Machine Translation,Evaluation of Hindi to Punjabi Machine Translation System
+q03,http://arxiv.org/abs/2510.06841v1,2,Machine Translation,GAMBIT+: A Challenge Set for Evaluating Gender Bias in Machine Translation Quality Estimation Metrics
+q03,http://arxiv.org/abs/2211.01355v1,2,Machine Translation,MT-GenEval: A Counterfactual and Contextual Dataset for Evaluating Gender Accuracy in Machine Translation
+q03,http://arxiv.org/abs/1909.01701v1,2,Machine Translation,SAO WMT19 Test Suite: Machine Translation of Audit Reports
+q03,http://arxiv.org/abs/2010.06203v2,1,Machine Translation,Mitigating Gender Bias in Machine Translation with Target Gender Annotations
+q03,http://arxiv.org/abs/1906.12068v1,1,Machine Translation,Lost in Translation: Loss and Decay of Linguistic Richness in Machine Translation
+q03,http://arxiv.org/abs/1706.09733v1,1,Machine Translation,Stronger Baselines for Trustable Results in Neural Machine Translation
+q03,http://arxiv.org/abs/2308.00158v6,1,Machine Translation,MTUncertainty: Assessing the Need for Post-editing of Machine Translation Outputs by Fine-tuning OpenAI LLMs
+q03,http://arxiv.org/abs/2406.07970v3,1,Machine Translation,Guiding In-Context Learning of LLMs through Quality Estimation for Machine Translation
+q03,http://arxiv.org/abs/2507.16515v1,1,Machine Translation,Introducing Quality Estimation to Machine Translation Post-editing Workflow: An Empirical Study on Its Usefulness
+q04,http://arxiv.org/abs/2310.10981v3,2,Summarization,Instructive Dialogue Summarization with Query Aggregations
+q04,http://arxiv.org/abs/1606.07965v1,2,Summarization,Summarizing Decisions in Spoken Meetings
+q04,http://arxiv.org/abs/1911.12237v2,2,Summarization,SAMSum Corpus: A Human-annotated Dialogue Dataset for Abstractive Summarization
+q04,http://arxiv.org/abs/2207.08305v1,2,Summarization,Effectiveness of French Language Models on Abstractive Dialogue Summarization Task
+q04,http://arxiv.org/abs/1709.00662v1,2,Summarization,Using Summarization to Discover Argument Facets in Online Ideological Dialog
+q04,http://arxiv.org/abs/2502.17328v1,2,Summarization,Mutual Reinforcement of LLM Dialogue Synthesis and Summarization Capabilities for Few-Shot Dialogue Summarization
+q04,http://arxiv.org/abs/2211.07145v2,2,Summarization,Towards Understanding Omission in Dialogue Summarization
+q04,http://arxiv.org/abs/2210.09474v1,2,Summarization,Leveraging Non-dialogue Summaries for Dialogue Summarization
+q04,http://arxiv.org/abs/2007.07841v1,2,Summarization,Align then Summarize: Automatic Alignment Methods for Summarization Corpus Creation
+q04,http://arxiv.org/abs/2402.16986v1,2,Summarization,Long Dialog Summarization: An Analysis
+q04,http://arxiv.org/abs/1606.07849v1,2,Summarization,Focused Meeting Summarization via Unsupervised Relation Extraction
+q04,http://arxiv.org/abs/2305.15894v1,2,Summarization,Private Meeting Summarization Without Performance Loss
+q04,http://arxiv.org/abs/2305.05280v2,2,Summarization,VCSUM: A Versatile Chinese Meeting Summarization Dataset
+q04,http://arxiv.org/abs/2009.06851v1,2,Summarization,Unsupervised Abstractive Dialogue Summarization for Tete-a-Tetes
+q04,http://arxiv.org/abs/1910.00825v1,2,Summarization,Abstractive Dialog Summarization with Semantic Scaffolds
+q04,http://arxiv.org/abs/2503.16513v1,1,Summarization,Medifact at PerAnsSumm 2025: Leveraging Lightweight Models for Perspective-Specific Summarization of Clinical Q&A Forums
+q04,http://arxiv.org/abs/2504.08024v3,1,Summarization,Summarizing Speech: A Comprehensive Survey
+q04,http://arxiv.org/abs/2110.06263v2,1,Summarization,Speech Summarization using Restricted Self-Attention
+q04,http://arxiv.org/abs/2108.12738v2,1,Summarization,SummerTime: Text Summarization Toolkit for Non-experts
+q04,http://arxiv.org/abs/2107.14691v1,1,Summarization,EmailSum: Abstractive Email Thread Summarization
+q04,http://arxiv.org/abs/2404.03561v1,1,Summarization,Select and Summarize: Scene Saliency for Movie Script Summarization
+q05,http://arxiv.org/abs/2509.20461v1,2,Summarization,Document Summarization with Conformal Importance Guarantees
+q05,http://arxiv.org/abs/2110.07844v1,2,Summarization,Modeling Endorsement for Multi-Document Abstractive Summarization
+q05,http://arxiv.org/abs/2311.17771v1,2,Summarization,Supervising the Centroid Baseline for Extractive Multi-Document Summarization
+q05,http://arxiv.org/abs/1909.13705v1,2,Summarization,A Closer Look at Data Bias in Neural Extractive Summarization Models
+q05,http://arxiv.org/abs/1708.07690v1,2,Summarization,Revisiting the Centroid-based Method: A Strong Baseline for Multi-Document Summarization
+q05,http://arxiv.org/abs/1708.01065v1,2,Summarization,Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset
+q05,http://arxiv.org/abs/1910.11411v1,2,Summarization,Multi-Document Summarization with Determinantal Point Processes and Contextualized Representations
+q05,http://arxiv.org/abs/1802.09426v2,2,Summarization,Tone Biased MMR Text Summarization
+q05,http://arxiv.org/abs/1909.12231v1,2,Summarization,Learning to Create Sentence Semantic Relation Graphs for Multi-Document Summarization
+q05,http://arxiv.org/abs/cs/0005020v1,2,Summarization,"Centroid-based summarization of multiple documents: sentence extraction, utility-based evaluation, and user studies"
+q05,http://arxiv.org/abs/2002.03259v1,2,Summarization,Rough Set based Aggregate Rank Measure & its Application to Supervised Multi Document Summarization
+q05,http://arxiv.org/abs/1807.11618v1,2,Summarization,An Enhanced Latent Semantic Analysis Approach for Arabic Document Summarization
+q05,http://arxiv.org/abs/1507.02062v1,2,Summarization,Multi-Document Summarization via Discriminative Summary Reranking
+q05,http://arxiv.org/abs/2408.15801v1,2,Summarization,Scaling Up Summarization: Leveraging Large Language Models for Long Text Extractive Summarization
+q05,http://arxiv.org/abs/2209.12714v1,2,Summarization,Text Summarization with Oracle Expectation
+q05,http://arxiv.org/abs/1704.04530v2,2,Summarization,Neural Extractive Summarization with Side Information
+q05,http://arxiv.org/abs/1707.07062v1,1,Summarization,A Pilot Study of Domain Adaptation Effect for Neural Abstractive Summarization
+q05,http://arxiv.org/abs/1909.08752v3,1,Summarization,Summary Level Training of Sentence Rewriting for Abstractive Summarization
+q05,http://arxiv.org/abs/2607.20442v1,1,Summarization,Naver-News-KO: A Korean News Summarization Dataset for Open-Source Fine-Tuning of Summarization Models
+q05,http://arxiv.org/abs/1805.06266v2,1,Summarization,A Unified Model for Extractive and Abstractive Summarization using Inconsistency Loss
+q05,http://arxiv.org/abs/2503.16513v1,1,Summarization,Medifact at PerAnsSumm 2025: Leveraging Lightweight Models for Perspective-Specific Summarization of Clinical Q&A Forums
+q05,http://arxiv.org/abs/2305.04853v2,1,Summarization,The Current State of Summarization
+q05,http://arxiv.org/abs/2108.01064v1,1,Summarization,Automated News Summarization Using Transformers
+q05,http://arxiv.org/abs/2211.15914v2,1,Summarization,Prompted Opinion Summarization with GPT-3.5
+q05,http://arxiv.org/abs/1812.10549v1,1,Summarization,Automatic Summarization of Natural Language
+q05,http://arxiv.org/abs/2110.07520v2,1,Summarization,Comparative Opinion Summarization via Collaborative Decoding
+q05,http://arxiv.org/abs/2211.11548v2,1,Summarization,Survey of Query-based Text Summarization
+q05,http://arxiv.org/abs/cs/0504061v1,1,Summarization,Summarization from Medical Documents: A Survey
+q05,http://arxiv.org/abs/2305.11231v2,1,Summarization,Recent Trends in Unsupervised Summarization
+q05,http://arxiv.org/abs/1606.07849v1,1,Summarization,Focused Meeting Summarization via Unsupervised Relation Extraction
+q05,http://arxiv.org/abs/1908.02285v1,1,Summarization,Text Summarization in the Biomedical Domain
+q05,http://arxiv.org/abs/2006.11063v4,1,Summarization,Dataset for Automatic Summarization of Russian News
+q05,http://arxiv.org/abs/0907.1814v1,1,Summarization,Bayesian Query-Focused Summarization
+q05,http://arxiv.org/abs/2204.02213v1,1,Summarization,EntSUM: A Data Set for Entity-Centric Summarization
+q05,http://arxiv.org/abs/2108.12738v2,1,Summarization,SummerTime: Text Summarization Toolkit for Non-experts
+q06,http://arxiv.org/abs/1809.00357v1,2,Machine Translation,Trivial Transfer Learning for Low-Resource Neural Machine Translation
+q06,http://arxiv.org/abs/1906.07286v1,2,Machine Translation,Generalizing Back-Translation in Neural Machine Translation
+q06,http://arxiv.org/abs/2509.07471v2,2,Machine Translation,From Scarcity to Efficiency: Investigating the Effects of Data Augmentation on African Machine Translation
+q06,http://arxiv.org/abs/1907.03060v1,2,Machine Translation,Exploiting Out-of-Domain Parallel Data through Multilingual Transfer Learning for Low-Resource Neural Machine Translation
+q06,http://arxiv.org/abs/1806.02525v2,2,Machine Translation,Multi-Source Neural Machine Translation with Missing Data
+q06,http://arxiv.org/abs/1805.11213v2,2,Machine Translation,Bi-Directional Neural Machine Translation with Synthetic Parallel Data
+q06,http://arxiv.org/abs/2109.15119v1,2,Machine Translation,Improved statistical machine translation using monolingual paraphrases
+q06,http://arxiv.org/abs/1909.07342v1,2,Machine Translation,Multilingual Neural Machine Translation for Zero-Resource Languages
+q06,http://arxiv.org/abs/1903.11437v1,2,Machine Translation,Using Monolingual Data in Neural Machine Translation: a Systematic Study
+q06,http://arxiv.org/abs/2204.04306v1,2,Machine Translation,MMTAfrica: Multilingual Machine Translation for African Languages
+q06,http://arxiv.org/abs/1611.04503v3,2,Machine Translation,Zero-resource Machine Translation by Multimodal Encoder-decoder Network with Multimedia Pivot
+q06,http://arxiv.org/abs/2504.02674v1,2,Machine Translation,Limitations of Religious Data and the Importance of the Target Domain: Towards Machine Translation for Guinea-Bissau Creole
+q06,http://arxiv.org/abs/2605.07533v1,2,Machine Translation,Why do Large Language Models Fail in Low-resource Translation? Unraveling the Token Dynamics of Large Language Models for Machine Translation
+q06,http://arxiv.org/abs/2310.14262v1,2,Machine Translation,Boosting Unsupervised Machine Translation with Pseudo-Parallel Data
+q06,http://arxiv.org/abs/2106.06875v1,2,Machine Translation,Don't Rule Out Monolingual Speakers: A Method For Crowdsourcing Machine Translation Data
+q06,http://arxiv.org/abs/1409.7085v1,1,Machine Translation,Semantically-Informed Syntactic Machine Translation: A Tree-Grafting Approach
+q06,http://arxiv.org/abs/1706.03872v1,1,Machine Translation,Six Challenges for Neural Machine Translation
+q06,http://arxiv.org/abs/1811.01064v1,1,Machine Translation,Neural Machine Translation into Language Varieties
+q06,http://arxiv.org/abs/1907.06210v1,1,Machine Translation,Simple Automatic Post-editing for Arabic-Japanese Machine Translation
+q06,http://arxiv.org/abs/1610.07418v1,1,Machine Translation,Statistical Machine Translation for Indian Languages: Mission Hindi
+q06,http://arxiv.org/abs/1610.08000v1,1,Machine Translation,Statistical Machine Translation for Indian Languages: Mission Hindi 2
+q06,http://arxiv.org/abs/1708.00993v1,1,Machine Translation,Exploiting Linguistic Resources for Neural Machine Translation Using Multi-task Learning
+q06,http://arxiv.org/abs/2010.09482v1,1,Machine Translation,Diving Deep into Context-Aware Neural Machine Translation
+q06,http://arxiv.org/abs/1805.12282v1,1,Machine Translation,On the Impact of Various Types of Noise on Neural Machine Translation
+q06,http://arxiv.org/abs/2208.05909v1,1,Machine Translation,Domain-Specific Text Generation for Machine Translation
+q07,http://arxiv.org/abs/2408.16440v2,2,Machine Translation,Instruction-tuned Large Language Models for Machine Translation in the Medical Domain
+q07,http://arxiv.org/abs/2406.02267v1,2,Machine Translation,Prompting Large Language Models with Human Error Markings for Self-Correcting Machine Translation
+q07,http://arxiv.org/abs/2308.00158v6,2,Machine Translation,MTUncertainty: Assessing the Need for Post-editing of Machine Translation Outputs by Fine-tuning OpenAI LLMs
+q07,http://arxiv.org/abs/2406.07970v3,2,Machine Translation,Guiding In-Context Learning of LLMs through Quality Estimation for Machine Translation
+q07,http://arxiv.org/abs/2605.07533v1,2,Machine Translation,Why do Large Language Models Fail in Low-resource Translation? Unraveling the Token Dynamics of Large Language Models for Machine Translation
+q07,http://arxiv.org/abs/2505.14347v2,2,Summarization,QA-prompting: Improving Summarization with Large Language Models using Question-Answering
+q07,http://arxiv.org/abs/2306.12916v3,2,Summarization,"Cross-lingual Cross-temporal Summarization: Dataset, Models, Evaluation"
+q07,http://arxiv.org/abs/2302.14229v4,2,Summarization,Zero-Shot Cross-Lingual Summarization via Large Language Models
+q07,http://arxiv.org/abs/2412.15487v2,2,Summarization,Multi-LLM Text Summarization
+q07,http://arxiv.org/abs/2502.17328v1,2,Summarization,Mutual Reinforcement of LLM Dialogue Synthesis and Summarization Capabilities for Few-Shot Dialogue Summarization
+q07,http://arxiv.org/abs/2211.15914v2,2,Summarization,Prompted Opinion Summarization with GPT-3.5
+q07,http://arxiv.org/abs/2408.15801v1,2,Summarization,Scaling Up Summarization: Leveraging Large Language Models for Long Text Extractive Summarization
+q07,http://arxiv.org/abs/2509.20900v3,2,Summarization,Learning to Summarize by Learning to Quiz: Adversarial Agentic Collaboration for Long Document Summarization
+q07,http://arxiv.org/abs/2308.10783v2,2,Sentiment Analysis,Zero- and Few-Shot Prompting with LLMs: A Comparative Study with Fine-tuned Models for Bangla Sentiment Analysis
+q07,http://arxiv.org/abs/2503.03225v2,2,Sentiment Analysis,Targeted Distillation for Sentiment Analysis
+q07,http://arxiv.org/abs/2311.01876v1,2,Sentiment Analysis,Sentiment Analysis through LLM Negotiations
+q07,http://arxiv.org/abs/2406.08068v2,2,Sentiment Analysis,Large Language Models Meet Text-Centric Multimodal Sentiment Analysis: A Survey
+q07,http://arxiv.org/abs/2308.07935v1,2,Sentiment Analysis,Transforming Sentiment Analysis in the Financial Domain with ChatGPT
+q07,http://arxiv.org/abs/2306.14096v5,2,Sentiment Analysis,Chinese Fine-Grained Financial Sentiment Analysis with Large Language Models
+q07,http://arxiv.org/abs/2306.17177v1,2,Sentiment Analysis,Leveraging ChatGPT As Text Annotation Tool For Sentiment Analysis
+q07,http://arxiv.org/abs/2405.09770v1,2,Sentiment Analysis,Optimization Techniques for Sentiment Analysis Based on LLM (GPT-3)
+q07,http://arxiv.org/abs/2309.02045v2,2,Sentiment Analysis,Enhance Multi-domain Sentiment Analysis of Review Texts through Prompting Strategies
+q07,http://arxiv.org/abs/2412.16976v3,2,Named Entity Recognition,On Fusing ChatGPT and Ensemble Learning in Discon-tinuous Named Entity Recognition in Health Corpora
+q07,http://arxiv.org/abs/2308.07791v1,2,Named Entity Recognition,Informed Named Entity Recognition Decoding for Generative Language Models
+q07,http://arxiv.org/abs/2412.02228v1,2,Named Entity Recognition,BANER: Boundary-Aware LLMs for Few-Shot Named Entity Recognition
+q07,http://arxiv.org/abs/2601.07528v2,2,Question Answering,From RAG to Agentic RAG for Faithful Islamic Question Answering
+q07,http://arxiv.org/abs/2404.14464v1,2,Question Answering,Tree of Reviews: A Tree-based Dynamic Iterative Retrieval Framework for Multi-hop Question Answering
+q07,http://arxiv.org/abs/2311.02956v1,2,Question Answering,In-Context Learning for Knowledge Base Question Answering for Unmanned Systems based on Large Language Models
+q07,http://arxiv.org/abs/2510.25621v1,2,Question Answering,FARSIQA: Faithful and Advanced RAG System for Islamic Question Answering
+q07,http://arxiv.org/abs/2507.23334v2,2,Question Answering,MUST-RAG: MUSical Text Question Answering with Retrieval Augmented Generation
+q07,http://arxiv.org/abs/2308.12060v3,2,Question Answering,FlexKBQA: A Flexible LLM-Powered Framework for Few-Shot Knowledge Base Question Answering
+q07,http://arxiv.org/abs/2406.06621v2,2,Question Answering,LinkQ: An LLM-Assisted Visual Interface for Knowledge Graph Question-Answering
+q07,http://arxiv.org/abs/2608.12008v1,2,Question Answering,Asymptotic Risk Calibration for Selective Question Answering
+q07,http://arxiv.org/abs/2609.17956v3,1,Machine Translation,TACTICS: Taxonomy-Aware Intelligent Corpus Sampling for Machine Translation
+q07,http://arxiv.org/abs/2609.12674v1,1,Machine Translation,Doc2FRC: Length-Consistent Document-Level Machine Translation via Fixed-Range Chunking
+q07,http://arxiv.org/abs/2609.16340v1,1,Machine Translation,StalePO: Anchored Token-Level Preference Optimization using Legacy Post-Edits in Machine Translation
+q07,http://arxiv.org/abs/2409.17939v1,1,Machine Translation,Predicting Anchored Text from Translation Memories for Machine Translation Using Deep Learning Methods
+q07,http://arxiv.org/abs/2310.10981v3,1,Summarization,Instructive Dialogue Summarization with Query Aggregations
+q07,http://arxiv.org/abs/2509.20461v1,1,Summarization,Document Summarization with Conformal Importance Guarantees
+q07,http://arxiv.org/abs/2305.04853v2,1,Summarization,The Current State of Summarization
+q07,http://arxiv.org/abs/2506.06930v1,1,Summarization,DiscoSum: Discourse-aware News Summarization
+q07,http://arxiv.org/abs/2502.16704v1,1,Summarization,Code Summarization Beyond Function Level
+q07,http://arxiv.org/abs/2508.09516v1,1,Sentiment Analysis,"Cross-lingual Aspect-Based Sentiment Analysis: A Survey on Tasks, Approaches, and Challenges"
+q07,http://arxiv.org/abs/2509.24080v1,1,Sentiment Analysis,Ensembling Multilingual Transformers for Robust Sentiment Analysis of Tweets
+q07,http://arxiv.org/abs/2510.04001v1,1,Named Entity Recognition,Named Entity Recognition in COVID-19 tweets with Entity Knowledge Augmentation
+q07,http://arxiv.org/abs/2305.14882v2,1,Question Answering,Dynamic Clue Bottlenecks: Towards Interpretable-by-Design Visual Question Answering
+q07,http://arxiv.org/abs/2402.00969v1,1,Question Answering,SPARQL Generation with Entity Pre-trained GPT for KG Question Answering
+q07,http://arxiv.org/abs/2509.17829v1,1,Question Answering,Towards Adaptive Context Management for Intelligent Conversational Question Answering
+q07,http://arxiv.org/abs/2209.01621v3,1,Question Answering,Interactive Question Answering Systems: Literature Review
+q07,http://arxiv.org/abs/2405.09335v1,1,Question Answering,Prompting-based Synthetic Data Generation for Few-Shot Question Answering
+q07,http://arxiv.org/abs/2510.18468v1,1,Question Answering,IMB: An Italian Medical Benchmark for Question Answering
+q07,http://arxiv.org/abs/2403.19454v1,1,Question Answering,JDocQA: Japanese Document Question Answering Dataset for Generative Language Models
+q08,http://arxiv.org/abs/2204.04306v1,2,Machine Translation,MMTAfrica: Multilingual Machine Translation for African Languages
+q08,http://arxiv.org/abs/2504.02674v1,2,Machine Translation,Limitations of Religious Data and the Importance of the Target Domain: Towards Machine Translation for Guinea-Bissau Creole
+q08,http://arxiv.org/abs/2012.06143v1,2,Machine Translation,Document-aligned Japanese-English Conversation Parallel Corpus
+q08,http://arxiv.org/abs/2607.20442v1,2,Summarization,Naver-News-KO: A Korean News Summarization Dataset for Open-Source Fine-Tuning of Summarization Models
+q08,http://arxiv.org/abs/2306.12916v3,2,Summarization,"Cross-lingual Cross-temporal Summarization: Dataset, Models, Evaluation"
+q08,http://arxiv.org/abs/2305.05280v2,2,Summarization,VCSUM: A Versatile Chinese Meeting Summarization Dataset
+q08,http://arxiv.org/abs/2006.11063v4,2,Summarization,Dataset for Automatic Summarization of Russian News
+q08,http://arxiv.org/abs/2308.10783v2,2,Sentiment Analysis,Zero- and Few-Shot Prompting with LLMs: A Comparative Study with Fine-tuned Models for Bangla Sentiment Analysis
+q08,http://arxiv.org/abs/1906.01830v1,2,Sentiment Analysis,ArSentD-LEV: A Multi-Topic Corpus for Target-based Sentiment Analysis in Arabic Levantine Tweets
+q08,http://arxiv.org/abs/2205.04185v1,2,Sentiment Analysis,A Dataset and BERT-based Models for Targeted Sentiment Analysis on Turkish Texts
+q08,http://arxiv.org/abs/2108.02524v1,2,Sentiment Analysis,Bambara Language Dataset for Sentiment Analysis
+q08,http://arxiv.org/abs/1908.01815v3,2,Sentiment Analysis,Pars-ABSA: an Aspect-based Sentiment Analysis dataset for Persian
+q08,http://arxiv.org/abs/2006.00210v1,2,Sentiment Analysis,A Sentiment Analysis Dataset for Code-Mixed Malayalam-English
+q08,http://arxiv.org/abs/2105.00810v1,2,Named Entity Recognition,NaijaNER : Comprehensive Named Entity Recognition for 5 Nigerian Languages
+q08,http://arxiv.org/abs/1810.08699v1,2,Named Entity Recognition,pioNER: Datasets and Baselines for Armenian Named Entity Recognition
+q08,http://arxiv.org/abs/2111.13419v2,2,Named Entity Recognition,KazNERD: Kazakh Named Entity Recognition Dataset
+q08,http://arxiv.org/abs/1908.05828v1,2,Named Entity Recognition,Named Entity Recognition for Nepali Language
+q08,http://arxiv.org/abs/2007.13626v2,2,Named Entity Recognition,Neural Named Entity Recognition for Kazakh
+q08,http://arxiv.org/abs/2405.04829v2,2,Named Entity Recognition,Fine-tuning Pre-trained Named Entity Recognition Models For Indian Languages
+q08,http://arxiv.org/abs/2304.03952v1,2,Named Entity Recognition,MphayaNER: Named Entity Recognition for Tshivenda
+q08,http://arxiv.org/abs/2204.06029v1,2,Named Entity Recognition,L3Cube-MahaNER: A Marathi Named Entity Recognition Dataset and BERT models
+q08,http://arxiv.org/abs/2311.07161v1,2,Named Entity Recognition,Developing a Named Entity Recognition Dataset for Tagalog
+q08,http://arxiv.org/abs/2402.18209v1,2,Named Entity Recognition,DANSK and DaCy 2.6.0: Domain Generalization of Danish Named Entity Recognition
+q08,http://arxiv.org/abs/2201.09997v1,2,Named Entity Recognition,"Razmecheno: Named Entity Recognition from Digital Archive of Diaries ""Prozhito"""
+q08,http://arxiv.org/abs/2504.21016v2,2,Named Entity Recognition,Nested Named-Entity Recognition on Vietnamese COVID-19: Dataset and Experiments
+q08,http://arxiv.org/abs/2201.06223v2,2,Question Answering,Korean-Specific Dataset for Table Question Answering
+q08,http://arxiv.org/abs/1906.05394v1,2,Question Answering,Neural Arabic Question Answering
+q08,http://arxiv.org/abs/2112.13634v1,2,Question Answering,A Survey on non-English Question Answering Dataset
+q08,http://arxiv.org/abs/2302.11752v5,2,Question Answering,EVJVQA Challenge: Multilingual Visual Question Answering
+q08,http://arxiv.org/abs/2410.10229v1,2,Question Answering,BanglaQuAD: A Bengali Open-domain Question Answering Dataset
+q08,http://arxiv.org/abs/2202.06219v1,2,Question Answering,PQuAD: A Persian Question Answering Dataset
+q08,http://arxiv.org/abs/2510.18468v1,2,Question Answering,IMB: An Italian Medical Benchmark for Question Answering
+q08,http://arxiv.org/abs/2109.11314v1,2,Question Answering,ParaShoot: A Hebrew Question Answering Dataset
+q08,http://arxiv.org/abs/2403.19454v1,2,Question Answering,JDocQA: Japanese Document Question Answering Dataset for Generative Language Models
+q08,http://arxiv.org/abs/2509.07471v2,1,Machine Translation,From Scarcity to Efficiency: Investigating the Effects of Data Augmentation on African Machine Translation
+q08,http://arxiv.org/abs/2303.14461v1,1,Summarization,Indian Language Summarization using Pretrained Sequence-to-Sequence Models
+q08,http://arxiv.org/abs/2610.38267v1,1,Summarization,Cross Lingual Abstractive Summarization for Marathi
+q08,http://arxiv.org/abs/1909.00156v1,1,Summarization,NCLS: Neural Cross-Lingual Summarization
+q08,http://arxiv.org/abs/2102.04490v2,1,Summarization,Unsupervised Abstractive Summarization of Bengali Text Documents
+q08,http://arxiv.org/abs/2109.13725v1,1,Sentiment Analysis,Sentiment Analysis in Twitter for Macedonian
+q08,http://arxiv.org/abs/1912.00741v1,1,Sentiment Analysis,SemEval-2017 Task 4: Sentiment Analysis in Twitter
+q08,http://arxiv.org/abs/2306.14096v5,1,Sentiment Analysis,Chinese Fine-Grained Financial Sentiment Analysis with Large Language Models
+q08,http://arxiv.org/abs/2412.05964v1,1,Sentiment Analysis,A Cross-Validation Study of Turkish Sentiment Analysis Datasets and Tools
+q08,http://arxiv.org/abs/2210.02063v3,1,Sentiment Analysis,Improving Sentiment Analysis By Emotion Lexicon Approach on Vietnamese Texts
+q08,http://arxiv.org/abs/1410.8668v1,1,Named Entity Recognition,Experiments to Improve Named Entity Recognition on Turkish Tweets
+q08,http://arxiv.org/abs/1407.2918v1,1,Named Entity Recognition,A Survey of Named Entity Recognition in Assamese and other Indian Languages
+q08,http://arxiv.org/abs/2310.11769v1,1,Named Entity Recognition,Annotated Job Ads with Named Entity Recognition
+q08,http://arxiv.org/abs/1901.04787v2,1,Named Entity Recognition,A Tweet Dataset Annotated for Named Entity Recognition and Stance Detection
+q08,http://arxiv.org/abs/cs/0306050v1,1,Named Entity Recognition,Introduction to the CoNLL-2003 Shared Task: Language-Independent Named Entity Recognition
+q08,http://arxiv.org/abs/cs/0209010v1,1,Named Entity Recognition,Introduction to the CoNLL-2002 Shared Task: Language-Independent Named Entity Recognition
+q08,http://arxiv.org/abs/1911.11403v1,1,Question Answering,SemEval-2015 Task 3: Answer Selection in Community Question Answering
+q08,http://arxiv.org/abs/2601.07528v2,1,Question Answering,From RAG to Agentic RAG for Faithful Islamic Question Answering
+q08,http://arxiv.org/abs/1912.01972v1,1,Question Answering,SemEval-2016 Task 3: Community Question Answering
+q08,http://arxiv.org/abs/2010.11856v3,1,Question Answering,XOR QA: Cross-lingual Open-Retrieval Question Answering
+q08,http://arxiv.org/abs/2211.09159v1,1,Question Answering,Unified Question Answering in Slovene
+q09,http://arxiv.org/abs/1909.07342v1,2,Machine Translation,Multilingual Neural Machine Translation for Zero-Resource Languages
+q09,http://arxiv.org/abs/2302.14229v4,2,Summarization,Zero-Shot Cross-Lingual Summarization via Large Language Models
+q09,http://arxiv.org/abs/2502.17328v1,2,Summarization,Mutual Reinforcement of LLM Dialogue Synthesis and Summarization Capabilities for Few-Shot Dialogue Summarization
+q09,http://arxiv.org/abs/2211.16164v1,2,Summarization,Few-shot Query-Focused Summarization with Prefix-Merging
+q09,http://arxiv.org/abs/2308.10783v2,2,Sentiment Analysis,Zero- and Few-Shot Prompting with LLMs: A Comparative Study with Fine-tuned Models for Bangla Sentiment Analysis
+q09,http://arxiv.org/abs/2112.03213v1,2,Sentiment Analysis,Zero-shot hashtag segmentation for multilingual sentiment analysis
+q09,http://arxiv.org/abs/2202.01924v3,2,Sentiment Analysis,Zero-Shot Aspect-Based Sentiment Analysis
+q09,http://arxiv.org/abs/2008.10570v1,2,Named Entity Recognition,Example-Based Named Entity Recognition
+q09,http://arxiv.org/abs/2310.19055v2,2,Named Entity Recognition,A Few-Shot Learning Focused Survey on Recent Named Entity Recognition and Relation Classification Methods
+q09,http://arxiv.org/abs/2412.02228v1,2,Named Entity Recognition,BANER: Boundary-Aware LLMs for Few-Shot Named Entity Recognition
+q09,http://arxiv.org/abs/1911.09812v1,2,Named Entity Recognition,Zero-Resource Cross-Lingual Named Entity Recognition
+q09,http://arxiv.org/abs/1812.06158v1,2,Named Entity Recognition,Few-shot classification in Named Entity Recognition Task
+q09,http://arxiv.org/abs/2404.09405v2,2,Named Entity Recognition,Few-shot Name Entity Recognition on StackOverflow
+q09,http://arxiv.org/abs/1911.06161v2,2,Named Entity Recognition,Enhanced Meta-Learning for Cross-lingual Named Entity Recognition with Minimal Resources
+q09,http://arxiv.org/abs/2308.12060v3,2,Question Answering,FlexKBQA: A Flexible LLM-Powered Framework for Few-Shot Knowledge Base Question Answering
+q09,http://arxiv.org/abs/2405.09335v1,2,Question Answering,Prompting-based Synthetic Data Generation for Few-Shot Question Answering
+q09,http://arxiv.org/abs/2111.11520v1,2,Question Answering,Zero-Shot Open-Book Question Answering
+q09,http://arxiv.org/abs/1611.04503v3,1,Machine Translation,Zero-resource Machine Translation by Multimodal Encoder-decoder Network with Multimedia Pivot
+q09,http://arxiv.org/abs/2406.07970v3,1,Machine Translation,Guiding In-Context Learning of LLMs through Quality Estimation for Machine Translation
+q09,http://arxiv.org/abs/2306.12916v3,1,Summarization,"Cross-lingual Cross-temporal Summarization: Dataset, Models, Evaluation"
+q09,http://arxiv.org/abs/2503.16513v1,1,Summarization,Medifact at PerAnsSumm 2025: Leveraging Lightweight Models for Perspective-Specific Summarization of Clinical Q&A Forums
+q09,http://arxiv.org/abs/2204.12639v1,1,Summarization,Executive Function: A Contrastive Value Policy for Resampling and Relabeling Perceptions via Hindsight Summarization?
+q09,http://arxiv.org/abs/2210.09474v1,1,Summarization,Leveraging Non-dialogue Summaries for Dialogue Summarization
+q09,http://arxiv.org/abs/2406.05360v1,1,Summarization,Flexible and Adaptable Summarization via Expertise Separation
+q09,http://arxiv.org/abs/2211.15914v2,1,Summarization,Prompted Opinion Summarization with GPT-3.5
+q09,http://arxiv.org/abs/2305.11231v2,1,Summarization,Recent Trends in Unsupervised Summarization
+q09,http://arxiv.org/abs/2009.06851v1,1,Summarization,Unsupervised Abstractive Dialogue Summarization for Tete-a-Tetes
+q09,http://arxiv.org/abs/2502.16704v1,1,Summarization,Code Summarization Beyond Function Level
+q09,http://arxiv.org/abs/2102.04490v2,1,Summarization,Unsupervised Abstractive Summarization of Bengali Text Documents
+q09,http://arxiv.org/abs/2308.07935v1,1,Sentiment Analysis,Transforming Sentiment Analysis in the Financial Domain with ChatGPT
+q09,http://arxiv.org/abs/2001.11384v1,1,Sentiment Analysis,Unsupervised Sentiment Analysis for Code-mixed Data
+q09,http://arxiv.org/abs/2203.14738v1,1,Named Entity Recognition,Using Domain Knowledge for Low Resource Named Entity Recognition
+q09,http://arxiv.org/abs/2510.04001v1,1,Named Entity Recognition,Named Entity Recognition in COVID-19 tweets with Entity Knowledge Augmentation
+q09,http://arxiv.org/abs/2211.03039v1,1,Named Entity Recognition,Prompt-based Text Entailment for Low-Resource Named Entity Recognition
+q09,http://arxiv.org/abs/2304.03952v1,1,Named Entity Recognition,MphayaNER: Named Entity Recognition for Tshivenda
+q09,http://arxiv.org/abs/1610.09914v1,1,Named Entity Recognition,Named Entity Recognition for Novel Types by Transfer Learning
+q09,http://arxiv.org/abs/2311.02956v1,1,Question Answering,In-Context Learning for Knowledge Base Question Answering for Unmanned Systems based on Large Language Models
+q09,http://arxiv.org/abs/2402.00969v1,1,Question Answering,SPARQL Generation with Entity Pre-trained GPT for KG Question Answering
+q10,http://arxiv.org/abs/2110.07844v1,2,Summarization,Modeling Endorsement for Multi-Document Abstractive Summarization
+q10,http://arxiv.org/abs/1707.07062v1,2,Summarization,A Pilot Study of Domain Adaptation Effect for Neural Abstractive Summarization
+q10,http://arxiv.org/abs/1909.08752v3,2,Summarization,Summary Level Training of Sentence Rewriting for Abstractive Summarization
+q10,http://arxiv.org/abs/1805.06266v2,2,Summarization,A Unified Model for Extractive and Abstractive Summarization using Inconsistency Loss
+q10,http://arxiv.org/abs/2207.08305v1,2,Summarization,Effectiveness of French Language Models on Abstractive Dialogue Summarization Task
+q10,http://arxiv.org/abs/2209.10492v2,2,Summarization,Summarization Programs: Interpretable Abstractive Summarization with Neural Modular Trees
+q10,http://arxiv.org/abs/2106.00104v1,2,Summarization,Text Summarization with Latent Queries
+q10,http://arxiv.org/abs/2212.03013v1,2,Summarization,Document-Level Abstractive Summarization
+q10,http://arxiv.org/abs/2110.04480v1,2,Summarization,Bayesian Active Summarization
+q10,http://arxiv.org/abs/2305.04853v2,2,Summarization,The Current State of Summarization
+q10,http://arxiv.org/abs/2108.01064v1,2,Summarization,Automated News Summarization Using Transformers
+q10,http://arxiv.org/abs/2610.38267v1,2,Summarization,Cross Lingual Abstractive Summarization for Marathi
+q10,http://arxiv.org/abs/2012.04281v1,2,Summarization,CTRLsum: Towards Generic Controllable Text Summarization
+q10,http://arxiv.org/abs/2211.01837v2,2,Summarization,Latent Prompt Tuning for Text Summarization
+q10,http://arxiv.org/abs/2212.09917v2,2,Summarization,Inverse Reinforcement Learning for Text Summarization
+q10,http://arxiv.org/abs/2204.09519v1,2,Summarization,A Survey on Neural Abstractive Summarization Methods and Factual Consistency of Summarization
+q10,http://arxiv.org/abs/2009.06851v1,2,Summarization,Unsupervised Abstractive Dialogue Summarization for Tete-a-Tetes
+q10,http://arxiv.org/abs/2302.01342v2,2,Summarization,Curriculum-Guided Abstractive Summarization
+q10,http://arxiv.org/abs/1909.10599v1,2,Summarization,Multi-stage Pretraining for Abstractive Summarization
+q10,http://arxiv.org/abs/2102.04490v2,2,Summarization,Unsupervised Abstractive Summarization of Bengali Text Documents
+q10,http://arxiv.org/abs/1910.00825v1,2,Summarization,Abstractive Dialog Summarization with Semantic Scaffolds
+q10,http://arxiv.org/abs/2106.10084v1,2,Summarization,Subjective Bias in Abstractive Summarization
+q10,http://arxiv.org/abs/2404.03561v1,2,Summarization,Select and Summarize: Scene Saliency for Movie Script Summarization
+q10,http://arxiv.org/abs/2110.01159v2,1,Summarization,TLDR9+: A Large Scale Resource for Extreme Summarization of Social Media Posts
+q10,http://arxiv.org/abs/2505.14347v2,1,Summarization,QA-prompting: Improving Summarization with Large Language Models using Question-Answering
+q10,http://arxiv.org/abs/2303.14461v1,1,Summarization,Indian Language Summarization using Pretrained Sequence-to-Sequence Models
+q10,http://arxiv.org/abs/1911.12237v2,1,Summarization,SAMSum Corpus: A Human-annotated Dialogue Dataset for Abstractive Summarization
+q10,http://arxiv.org/abs/2010.06792v2,1,Summarization,Summarizing Text on Any Aspects: A Knowledge-Informed Weakly-Supervised Approach
+q10,http://arxiv.org/abs/2302.14229v4,1,Summarization,Zero-Shot Cross-Lingual Summarization via Large Language Models
+q10,http://arxiv.org/abs/2504.19339v3,1,Summarization,Explanatory Summarization with Discourse-Driven Planning
+q10,http://arxiv.org/abs/2210.09474v1,1,Summarization,Leveraging Non-dialogue Summaries for Dialogue Summarization
+q10,http://arxiv.org/abs/2501.16181v1,1,Summarization,Can summarization approximate simplification? A gold standard comparison
+q10,http://arxiv.org/abs/2211.15914v2,1,Summarization,Prompted Opinion Summarization with GPT-3.5
+q10,http://arxiv.org/abs/2211.16164v1,1,Summarization,Few-shot Query-Focused Summarization with Prefix-Merging
+q10,http://arxiv.org/abs/1909.00156v1,1,Summarization,NCLS: Neural Cross-Lingual Summarization
+q10,http://arxiv.org/abs/1812.10549v1,1,Summarization,Automatic Summarization of Natural Language
+q10,http://arxiv.org/abs/2110.07520v2,1,Summarization,Comparative Opinion Summarization via Collaborative Decoding
+q10,http://arxiv.org/abs/2305.11231v2,1,Summarization,Recent Trends in Unsupervised Summarization
+q10,http://arxiv.org/abs/2204.04869v1,1,Summarization,Evaluation of Automatic Text Summarization using Synthetic Facts
+q10,http://arxiv.org/abs/2006.11063v4,1,Summarization,Dataset for Automatic Summarization of Russian News
+q10,http://arxiv.org/abs/2110.06263v2,1,Summarization,Speech Summarization using Restricted Self-Attention
+q10,http://arxiv.org/abs/2108.12738v2,1,Summarization,SummerTime: Text Summarization Toolkit for Non-experts
+q10,http://arxiv.org/abs/2107.14691v1,1,Summarization,EmailSum: Abstractive Email Thread Summarization
+q11,http://arxiv.org/abs/2207.05691v2,2,Sentiment Analysis,"The MuSe 2022 Multimodal Sentiment Analysis Challenge: Humor, Emotional Reactions, and Stress"
+q11,http://arxiv.org/abs/1906.01830v1,2,Sentiment Analysis,ArSentD-LEV: A Multi-Topic Corpus for Target-based Sentiment Analysis in Arabic Levantine Tweets
+q11,http://arxiv.org/abs/2305.03369v1,2,Sentiment Analysis,"The MuSe 2023 Multimodal Sentiment Analysis Challenge: Mimicked Emotions, Cross-Cultural Humour, and Personalisation"
+q11,http://arxiv.org/abs/1707.09538v1,2,Sentiment Analysis,Benchmarking Multimodal Sentiment Analysis
+q11,http://arxiv.org/abs/2309.01339v1,2,Sentiment Analysis,UniSA: Unified Generative Framework for Sentiment Analysis
+q11,http://arxiv.org/abs/1707.07250v1,2,Sentiment Analysis,Tensor Fusion Network for Multimodal Sentiment Analysis
+q11,http://arxiv.org/abs/1809.02782v2,2,Sentiment Analysis,Sentiment analysis for Arabic language: A brief survey of approaches and techniques
+q11,http://arxiv.org/abs/2406.08068v2,2,Sentiment Analysis,Large Language Models Meet Text-Centric Multimodal Sentiment Analysis: A Survey
+q11,http://arxiv.org/abs/2305.07611v3,2,Sentiment Analysis,Multimodal Sentiment Analysis: A Survey
+q11,http://arxiv.org/abs/2502.03827v1,2,Sentiment Analysis,"A comprehensive survey of contemporary Arabic sentiment analysis: Methods, Challenges, and Future Directions"
+q11,http://arxiv.org/abs/2412.07292v1,2,Sentiment Analysis,Multimodal Sentiment Analysis Based on Causal Reasoning
+q11,http://arxiv.org/abs/2210.05790v1,2,Sentiment Analysis,Transfer Learning with Joint Fine-Tuning for Multimodal Sentiment Analysis
+q11,http://arxiv.org/abs/2005.12240v1,2,Sentiment Analysis,A review of sentiment analysis research in Arabic language
+q11,http://arxiv.org/abs/2412.03625v1,2,Sentiment Analysis,Multimodal Sentiment Analysis Based on BERT and ResNet
+q11,http://arxiv.org/abs/2301.02521v1,2,Sentiment Analysis,SAIDS: A Novel Approach for Sentiment Analysis Informed of Dialect and Sarcasm
+q11,http://arxiv.org/abs/1907.06210v1,1,Machine Translation,Simple Automatic Post-editing for Arabic-Japanese Machine Translation
+q11,http://arxiv.org/abs/1807.11618v1,1,Summarization,An Enhanced Latent Semantic Analysis Approach for Arabic Document Summarization
+q11,http://arxiv.org/abs/1912.00741v1,1,Sentiment Analysis,SemEval-2017 Task 4: Sentiment Analysis in Twitter
+q11,http://arxiv.org/abs/2403.06060v1,1,Sentiment Analysis,Ensemble Language Models for Multilingual Sentiment Analysis
+q11,http://arxiv.org/abs/1911.11403v1,1,Question Answering,SemEval-2015 Task 3: Answer Selection in Community Question Answering
+q11,http://arxiv.org/abs/2601.07528v2,1,Question Answering,From RAG to Agentic RAG for Faithful Islamic Question Answering
+q11,http://arxiv.org/abs/1912.01972v1,1,Question Answering,SemEval-2016 Task 3: Community Question Answering
+q11,http://arxiv.org/abs/1912.00730v1,1,Question Answering,SemEval-2017 Task 3: Community Question Answering
+q11,http://arxiv.org/abs/1906.05394v1,1,Question Answering,Neural Arabic Question Answering
+q12,http://arxiv.org/abs/2203.06925v5,2,Named Entity Recognition,WCL-BBCD: A Contrastive Learning and Knowledge Graph Approach to Named Entity Recognition
+q12,http://arxiv.org/abs/1410.7182v1,2,Named Entity Recognition,Analysis of Named Entity Recognition and Linking for Tweets
+q12,http://arxiv.org/abs/1811.10418v1,2,Named Entity Recognition,Combining neural and knowledge-based approaches to Named Entity Recognition in Polish
+q12,http://arxiv.org/abs/1809.10044v2,2,Question Answering,No One is Perfect: Analysing the Performance of Question Answering Components over the DBpedia Knowledge Graph
+q12,http://arxiv.org/abs/2311.02956v1,2,Question Answering,In-Context Learning for Knowledge Base Question Answering for Unmanned Systems based on Large Language Models
+q12,http://arxiv.org/abs/2402.00969v1,2,Question Answering,SPARQL Generation with Entity Pre-trained GPT for KG Question Answering
+q12,http://arxiv.org/abs/2308.12060v3,2,Question Answering,FlexKBQA: A Flexible LLM-Powered Framework for Few-Shot Knowledge Base Question Answering
+q12,http://arxiv.org/abs/2406.06621v2,2,Question Answering,LinkQ: An LLM-Assisted Visual Interface for Knowledge Graph Question-Answering
+q12,http://arxiv.org/abs/1911.12267v1,2,Question Answering,A Vietnamese Question Answering System
+q12,http://arxiv.org/abs/1710.08634v1,2,Question Answering,Using Multi-Label Classification for Improved Question Answering
+q12,http://arxiv.org/abs/1512.01337v4,2,Question Answering,Neural Generative Question Answering
+q12,http://arxiv.org/abs/2005.03640v1,2,Question Answering,Where is Linked Data in Question Answering over Linked Data?
+q12,http://arxiv.org/abs/1803.00712v3,2,Question Answering,A Factoid Question Answering System for Vietnamese
+q12,http://arxiv.org/abs/1604.00727v4,2,Question Answering,Character-Level Question Answering with Attention
+q12,http://arxiv.org/abs/2212.00975v2,2,Question Answering,Relation-Aware Language-Graph Transformer for Question Answering
+q12,http://arxiv.org/abs/1810.04000v1,2,Question Answering,The combination of context information to enhance simple question answering
+q12,http://arxiv.org/abs/1805.03784v1,1,Named Entity Recognition,SlugNERDS: A Named Entity Recognition Tool for Open Domain Dialogue Systems
+q12,http://arxiv.org/abs/2005.01866v1,1,Named Entity Recognition,Soft Gazetteers for Low-Resource Named Entity Recognition
+q12,http://arxiv.org/abs/2008.03415v1,1,Named Entity Recognition,Assessing Demographic Bias in Named Entity Recognition
+q12,http://arxiv.org/abs/2210.11987v2,1,Named Entity Recognition,Joint Speech Translation and Named Entity Recognition
+q12,http://arxiv.org/abs/2510.25621v1,1,Question Answering,FARSIQA: Faithful and Advanced RAG System for Islamic Question Answering
+q12,http://arxiv.org/abs/2008.00544v1,1,Question Answering,Video Question Answering on Screencast Tutorials
+q12,http://arxiv.org/abs/2209.01621v3,1,Question Answering,Interactive Question Answering Systems: Literature Review
+q12,http://arxiv.org/abs/1904.05276v1,1,Question Answering,Advances in Natural Language Question Answering: A Review
+q12,http://arxiv.org/abs/1902.09087v1,1,Question Answering,Lattice CNNs for Matching Based Chinese Question Answering
+q12,http://arxiv.org/abs/2309.15779v1,1,Question Answering,Question answering using deep learning in low resource Indian language Marathi
+q13,http://arxiv.org/abs/2303.09306v2,2,Named Entity Recognition,BanglaCoNER: Towards Robust Bangla Complex Named Entity Recognition
+q13,http://arxiv.org/abs/1908.10261v1,2,Named Entity Recognition,A Morpho-Syntactically Informed LSTM-CRF Model for Named Entity Recognition
+q13,http://arxiv.org/abs/2206.07318v1,2,Named Entity Recognition,CMNEROne at SemEval-2022 Task 11: Code-Mixed Named Entity Recognition by leveraging multilingual data
+q13,http://arxiv.org/abs/2302.10314v1,2,Named Entity Recognition,Dynamic Named Entity Recognition
+q13,http://arxiv.org/abs/1809.08730v2,2,Named Entity Recognition,Deformable Stacked Structure for Named Entity Recognition
+q13,http://arxiv.org/abs/1308.1004v3,2,Named Entity Recognition,Boundary identification of events in clinical named entity recognition
+q13,http://arxiv.org/abs/2111.13419v2,2,Named Entity Recognition,KazNERD: Kazakh Named Entity Recognition Dataset
+q13,http://arxiv.org/abs/2203.06925v5,2,Named Entity Recognition,WCL-BBCD: A Contrastive Learning and Knowledge Graph Approach to Named Entity Recognition
+q13,http://arxiv.org/abs/2002.11910v1,2,Named Entity Recognition,Integrating Boundary Assembling into a DNN Framework for Named Entity Recognition in Chinese Social Media Text
+q13,http://arxiv.org/abs/2401.17206v1,2,Named Entity Recognition,Gazetteer-Enhanced Bangla Named Entity Recognition with BanglaBERT Semantic Embeddings K-Means-Infused CRF Model
+q13,http://arxiv.org/abs/2005.01634v3,2,Named Entity Recognition,Code and Named Entity Recognition in StackOverflow
+q13,http://arxiv.org/abs/2208.14627v1,2,Named Entity Recognition,Application of Data Encryption in Chinese Named Entity Recognition
+q13,http://arxiv.org/abs/1603.01360v3,2,Named Entity Recognition,Neural Architectures for Named Entity Recognition
+q13,http://arxiv.org/abs/2007.13626v2,2,Named Entity Recognition,Neural Named Entity Recognition for Kazakh
+q13,http://arxiv.org/abs/2305.06330v1,2,Named Entity Recognition,Korean Named Entity Recognition Based on Language-Specific Features
+q13,http://arxiv.org/abs/2109.15121v1,2,Named Entity Recognition,Feature-Rich Named Entity Recognition for Bulgarian Using Conditional Random Fields
+q13,http://arxiv.org/abs/2011.01504v1,2,Named Entity Recognition,BioNerFlair: biomedical named entity recognition using flair embedding and sequence tagger
+q13,http://arxiv.org/abs/1811.10418v1,2,Named Entity Recognition,Combining neural and knowledge-based approaches to Named Entity Recognition in Polish
+q13,http://arxiv.org/abs/2211.14739v1,2,Named Entity Recognition,MNER-QG: An End-to-End MRC framework for Multimodal Named Entity Recognition with Query Grounding
+q13,http://arxiv.org/abs/1906.09978v1,2,Named Entity Recognition,"Multilingual Named Entity Recognition Using Pretrained Embeddings, Attention Mechanism and NCRF"
+q13,http://arxiv.org/abs/1409.8008v1,2,Named Entity Recognition,CRF-based Named Entity Recognition @ICON 2013
+q13,http://arxiv.org/abs/1809.08928v1,2,Question Answering,Joint Multitask Learning for Community Question Answering Using Task-Specific Embeddings
+q13,http://arxiv.org/abs/2005.01866v1,1,Named Entity Recognition,Soft Gazetteers for Low-Resource Named Entity Recognition
+q13,http://arxiv.org/abs/1410.8668v1,1,Named Entity Recognition,Experiments to Improve Named Entity Recognition on Turkish Tweets
+q13,http://arxiv.org/abs/1407.2918v1,1,Named Entity Recognition,A Survey of Named Entity Recognition in Assamese and other Indian Languages
+q13,http://arxiv.org/abs/2003.08875v1,1,Named Entity Recognition,Beheshti-NER: Persian Named Entity Recognition Using BERT
+q13,http://arxiv.org/abs/1810.13097v2,1,Named Entity Recognition,Attentive Neural Network for Named Entity Recognition in Vietnamese
+q13,http://arxiv.org/abs/1810.08699v1,1,Named Entity Recognition,pioNER: Datasets and Baselines for Armenian Named Entity Recognition
+q13,http://arxiv.org/abs/2203.14738v1,1,Named Entity Recognition,Using Domain Knowledge for Low Resource Named Entity Recognition
+q13,http://arxiv.org/abs/1706.00506v1,1,Named Entity Recognition,Morphological Embeddings for Named Entity Recognition in Morphologically Rich Languages
+q13,http://arxiv.org/abs/1705.10610v4,1,Named Entity Recognition,The Importance of Automatic Syntactic Features in Vietnamese Named Entity Recognition
+q13,http://arxiv.org/abs/1906.08449v1,1,Named Entity Recognition,Multi-Grained Named Entity Recognition
+q13,http://arxiv.org/abs/2203.15101v1,1,Named Entity Recognition,Federated Named Entity Recognition
+q13,http://arxiv.org/abs/1902.10118v1,1,Named Entity Recognition,Multi-Task Learning with Contextualized Word Representations for Extented Named Entity Recognition
+q13,http://arxiv.org/abs/2208.11039v2,1,Named Entity Recognition,Flat Multi-modal Interaction Transformer for Named Entity Recognition
+q13,http://arxiv.org/abs/2411.05057v1,1,Named Entity Recognition,A Brief History of Named Entity Recognition
+q13,http://arxiv.org/abs/1809.08386v1,1,Named Entity Recognition,A Byte-sized Approach to Named Entity Recognition
+q13,http://arxiv.org/abs/1911.09812v1,1,Named Entity Recognition,Zero-Resource Cross-Lingual Named Entity Recognition
+q13,http://arxiv.org/abs/1906.07592v1,1,Named Entity Recognition,Towards Robust Named Entity Recognition for Historic German
+q13,http://arxiv.org/abs/1812.06158v1,1,Named Entity Recognition,Few-shot classification in Named Entity Recognition Task
+q13,http://arxiv.org/abs/1610.09914v1,1,Named Entity Recognition,Named Entity Recognition for Novel Types by Transfer Learning
+q13,http://arxiv.org/abs/2504.21016v2,1,Named Entity Recognition,Nested Named-Entity Recognition on Vietnamese COVID-19: Dataset and Experiments
+q13,http://arxiv.org/abs/1707.05127v1,1,Named Entity Recognition,Neural Reranking for Named Entity Recognition
+q13,http://arxiv.org/abs/1911.04474v3,1,Named Entity Recognition,TENER: Adapting Transformer Encoder for Named Entity Recognition
+q14,http://arxiv.org/abs/1509.09097v1,2,Machine Translation,Polish - English Speech Statistical Machine Translation Systems for the IWSLT 2013
+q14,http://arxiv.org/abs/1911.12798v1,2,Machine Translation,Multimodal Machine Translation through Visuals and Speech
+q14,http://arxiv.org/abs/1509.08874v1,2,Machine Translation,Polish - English Speech Statistical Machine Translation Systems for the IWSLT 2014
+q14,http://arxiv.org/abs/1606.07965v1,2,Summarization,Summarizing Decisions in Spoken Meetings
+q14,http://arxiv.org/abs/2504.08024v3,2,Summarization,Summarizing Speech: A Comprehensive Survey
+q14,http://arxiv.org/abs/2110.06263v2,2,Summarization,Speech Summarization using Restricted Self-Attention
+q14,http://arxiv.org/abs/2207.05691v2,2,Sentiment Analysis,"The MuSe 2022 Multimodal Sentiment Analysis Challenge: Humor, Emotional Reactions, and Stress"
+q14,http://arxiv.org/abs/2305.03369v1,2,Sentiment Analysis,"The MuSe 2023 Multimodal Sentiment Analysis Challenge: Mimicked Emotions, Cross-Cultural Humour, and Personalisation"
+q14,http://arxiv.org/abs/1802.06209v1,2,Sentiment Analysis,Sentiment Analysis on Speaker Specific Speech Data
+q14,http://arxiv.org/abs/1707.07250v1,2,Sentiment Analysis,Tensor Fusion Network for Multimodal Sentiment Analysis
+q14,http://arxiv.org/abs/2209.13736v1,2,Named Entity Recognition,"An Effective, Performant Named Entity Recognition System for Noisy Business Telephone Conversation Transcripts"
+q14,http://arxiv.org/abs/2210.11987v2,2,Named Entity Recognition,Joint Speech Translation and Named Entity Recognition
+q14,http://arxiv.org/abs/2505.07365v2,2,Question Answering,Multi-Domain Audio Question Answering Benchmark Toward Acoustic Content Reasoning
+q14,http://arxiv.org/abs/1911.09655v1,2,Question Answering,Temporal Reasoning via Audio Question Answering
+q14,http://arxiv.org/abs/1705.00464v2,2,Question Answering,Speech-Based Visual Question Answering
+q14,http://arxiv.org/abs/1805.04453v1,1,Machine Translation,Bootstrapping Multilingual Intent Models via Machine Translation for Dialog Automation
+q14,http://arxiv.org/abs/1510.00001v1,1,Machine Translation,Polish to English Statistical Machine Translation
+q14,http://arxiv.org/abs/2207.08305v1,1,Summarization,Effectiveness of French Language Models on Abstractive Dialogue Summarization Task
+q14,http://arxiv.org/abs/2007.07841v1,1,Summarization,Align then Summarize: Automatic Alignment Methods for Summarization Corpus Creation
+q14,http://arxiv.org/abs/2009.08018v1,1,Summarization,Multi-modal Summarization for Video-containing Documents
+q14,http://arxiv.org/abs/1606.07849v1,1,Summarization,Focused Meeting Summarization via Unsupervised Relation Extraction
+q14,http://arxiv.org/abs/2305.15894v1,1,Summarization,Private Meeting Summarization Without Performance Loss
+q14,http://arxiv.org/abs/2305.05280v2,1,Summarization,VCSUM: A Versatile Chinese Meeting Summarization Dataset
+q14,http://arxiv.org/abs/1707.09538v1,1,Sentiment Analysis,Benchmarking Multimodal Sentiment Analysis
+q14,http://arxiv.org/abs/2305.07611v3,1,Sentiment Analysis,Multimodal Sentiment Analysis: A Survey
+q15,http://arxiv.org/abs/cs/0011003v1,2,Machine Translation,Applying Machine Translation to Two-Stage Cross-Language Information Retrieval
+q15,http://arxiv.org/abs/2410.13118v1,2,Named Entity Recognition,Retrieval-Enhanced Named Entity Recognition
+q15,http://arxiv.org/abs/2601.07528v2,2,Question Answering,From RAG to Agentic RAG for Faithful Islamic Question Answering
+q15,http://arxiv.org/abs/2404.14464v1,2,Question Answering,Tree of Reviews: A Tree-based Dynamic Iterative Retrieval Framework for Multi-hop Question Answering
+q15,http://arxiv.org/abs/2510.25621v1,2,Question Answering,FARSIQA: Faithful and Advanced RAG System for Islamic Question Answering
+q15,http://arxiv.org/abs/2507.23334v2,2,Question Answering,MUST-RAG: MUSical Text Question Answering with Retrieval Augmented Generation
+q15,http://arxiv.org/abs/1906.05394v1,2,Question Answering,Neural Arabic Question Answering
+q15,http://arxiv.org/abs/1803.08652v1,2,Question Answering,Studio Ousia's Quiz Bowl Question Answering System
+q15,http://arxiv.org/abs/2211.09401v1,2,Question Answering,Open-Domain Conversational Question Answering with Historical Answers
+q15,http://arxiv.org/abs/2010.11856v3,2,Question Answering,XOR QA: Cross-lingual Open-Retrieval Question Answering
+q15,http://arxiv.org/abs/1801.02832v1,2,Question Answering,Biomedical Question Answering via Weighted Neural Network Passage Retrieval
+q15,http://arxiv.org/abs/2111.11520v1,2,Question Answering,Zero-Shot Open-Book Question Answering
+q15,http://arxiv.org/abs/2111.10044v1,2,Question Answering,Building a Question Answering System for the Manufacturing Domain
+q15,http://arxiv.org/abs/2212.03013v1,1,Summarization,Document-Level Abstractive Summarization
+q15,http://arxiv.org/abs/1604.00400v1,1,Summarization,Revisiting Summarization Evaluation for Scientific Articles
+q15,http://arxiv.org/abs/0907.1814v1,1,Summarization,Bayesian Query-Focused Summarization
+q15,http://arxiv.org/abs/2502.16704v1,1,Summarization,Code Summarization Beyond Function Level
+q15,http://arxiv.org/abs/2503.20836v1,1,Named Entity Recognition,Named Entity Recognition in Context
+q15,http://arxiv.org/abs/2303.02915v1,1,Named Entity Recognition,GlobalNER: Incorporating Non-local Information into Named Entity Recognition
+q15,http://arxiv.org/abs/1911.11403v1,1,Question Answering,SemEval-2015 Task 3: Answer Selection in Community Question Answering
+q15,http://arxiv.org/abs/2311.02956v1,1,Question Answering,In-Context Learning for Knowledge Base Question Answering for Unmanned Systems based on Large Language Models
+q15,http://arxiv.org/abs/2109.15120v1,1,Question Answering,SUper Team at SemEval-2016 Task 3: Building a feature-rich system for community question answering
+q15,http://arxiv.org/abs/1912.01972v1,1,Question Answering,SemEval-2016 Task 3: Community Question Answering
+q15,http://arxiv.org/abs/1912.00730v1,1,Question Answering,SemEval-2017 Task 3: Community Question Answering
+q15,http://arxiv.org/abs/1706.06749v1,1,Question Answering,Cross-language Learning with Adversarial Neural Networks: Application to Community Question Answering
+q15,http://arxiv.org/abs/2209.01621v3,1,Question Answering,Interactive Question Answering Systems: Literature Review
+q15,http://arxiv.org/abs/1801.02073v2,1,Question Answering,Analysis of Wikipedia-based Corpora for Question Answering
+q15,http://arxiv.org/abs/2002.01984v1,1,Question Answering,"UNCC Biomedical Semantic Question Answering Systems. BioASQ: Task-7B, Phase-B"
+q15,http://arxiv.org/abs/1902.09087v1,1,Question Answering,Lattice CNNs for Matching Based Chinese Question Answering
+q15,http://arxiv.org/abs/2510.18468v1,1,Question Answering,IMB: An Italian Medical Benchmark for Question Answering
+q16,http://arxiv.org/abs/2109.13725v1,2,Sentiment Analysis,Sentiment Analysis in Twitter for Macedonian
+q16,http://arxiv.org/abs/1802.05737v1,2,Sentiment Analysis,JU_KS@SAIL_CodeMixed-2017: Sentiment Analysis for Indian Code Mixed Social Media Texts
+q16,http://arxiv.org/abs/1909.13568v1,2,Sentiment Analysis,A Hybrid Persian Sentiment Analysis Framework: Integrating Dependency Grammar Based Rules and Deep Neural Networks
+q16,http://arxiv.org/abs/2308.10783v2,2,Sentiment Analysis,Zero- and Few-Shot Prompting with LLMs: A Comparative Study with Fine-tuned Models for Bangla Sentiment Analysis
+q16,http://arxiv.org/abs/2604.25392v1,2,Sentiment Analysis,Benchmarking PyCaret AutoML Against IndoBERT Fine-Tuning for Sentiment Analysis on Indonesian IKN Twitter Data
+q16,http://arxiv.org/abs/1906.01830v1,2,Sentiment Analysis,ArSentD-LEV: A Multi-Topic Corpus for Target-based Sentiment Analysis in Arabic Levantine Tweets
+q16,http://arxiv.org/abs/2605.01322v1,2,Sentiment Analysis,Benchmarking LightGBM and BiLSTM for Sentiment Analysis on Indonesian E-Commerce Reviews
+q16,http://arxiv.org/abs/2508.09516v1,2,Sentiment Analysis,"Cross-lingual Aspect-Based Sentiment Analysis: A Survey on Tasks, Approaches, and Challenges"
+q16,http://arxiv.org/abs/2605.07793v1,2,Sentiment Analysis,Hybrid TF--IDF Logistic Regression and MLP Neural Baseline for Indonesian Three-Class Sentiment Analysis on Social Media Text
+q16,http://arxiv.org/abs/2605.03439v1,2,Sentiment Analysis,"Benchmarking Logistic Regression, SVM, Naive Bayes, and IndoBERT Fine-Tuning for Sentiment Analysis on Indonesian Product Reviews"
+q16,http://arxiv.org/abs/2604.25452v1,2,Sentiment Analysis,"Benchmarking Logistic Regression, SVM, and LightGBM Against BiLSTM with Attention for Sentiment Analysis on Indonesian Product Reviews"
+q16,http://arxiv.org/abs/1912.11973v2,2,Sentiment Analysis,Language Independent Sentiment Analysis
+q16,http://arxiv.org/abs/1911.12544v1,2,Sentiment Analysis,Language-Independent Sentiment Analysis Using Subjectivity and Positional Information
+q16,http://arxiv.org/abs/1908.00321v1,2,Sentiment Analysis,Sentiment Analysis at SEPLN (TASS)-2019: Sentiment Analysis at Tweet level using Deep Learning
+q16,http://arxiv.org/abs/2509.24080v1,2,Sentiment Analysis,Ensembling Multilingual Transformers for Robust Sentiment Analysis of Tweets
+q16,http://arxiv.org/abs/1809.02782v2,2,Sentiment Analysis,Sentiment analysis for Arabic language: A brief survey of approaches and techniques
+q16,http://arxiv.org/abs/2502.03827v1,2,Sentiment Analysis,"A comprehensive survey of contemporary Arabic sentiment analysis: Methods, Challenges, and Future Directions"
+q16,http://arxiv.org/abs/2304.04703v1,2,Sentiment Analysis,Transfer Learning for Low-Resource Sentiment Analysis
+q16,http://arxiv.org/abs/2306.14096v5,2,Sentiment Analysis,Chinese Fine-Grained Financial Sentiment Analysis with Large Language Models
+q16,http://arxiv.org/abs/2005.12240v1,2,Sentiment Analysis,A review of sentiment analysis research in Arabic language
+q16,http://arxiv.org/abs/2205.04185v1,2,Sentiment Analysis,A Dataset and BERT-based Models for Targeted Sentiment Analysis on Turkish Texts
+q16,http://arxiv.org/abs/2403.06060v1,2,Sentiment Analysis,Ensemble Language Models for Multilingual Sentiment Analysis
+q16,http://arxiv.org/abs/2112.03213v1,2,Sentiment Analysis,Zero-shot hashtag segmentation for multilingual sentiment analysis
+q16,http://arxiv.org/abs/2001.11384v1,2,Sentiment Analysis,Unsupervised Sentiment Analysis for Code-mixed Data
+q16,http://arxiv.org/abs/2510.04291v1,2,Sentiment Analysis,PABSA: Hybrid Framework for Persian Aspect-Based Sentiment Analysis
+q16,http://arxiv.org/abs/2108.02524v1,2,Sentiment Analysis,Bambara Language Dataset for Sentiment Analysis
+q16,http://arxiv.org/abs/1908.01815v3,2,Sentiment Analysis,Pars-ABSA: an Aspect-based Sentiment Analysis dataset for Persian
+q16,http://arxiv.org/abs/2412.05964v1,2,Sentiment Analysis,A Cross-Validation Study of Turkish Sentiment Analysis Datasets and Tools
+q16,http://arxiv.org/abs/2301.02521v1,2,Sentiment Analysis,SAIDS: A Novel Approach for Sentiment Analysis Informed of Dialect and Sarcasm
+q16,http://arxiv.org/abs/1806.04511v1,2,Sentiment Analysis,Multilingual Sentiment Analysis: An RNN-Based Framework for Limited Data
+q16,http://arxiv.org/abs/2210.02063v3,2,Sentiment Analysis,Improving Sentiment Analysis By Emotion Lexicon Approach on Vietnamese Texts
+q16,http://arxiv.org/abs/2006.00210v1,2,Sentiment Analysis,A Sentiment Analysis Dataset for Code-Mixed Malayalam-English
+q16,http://arxiv.org/abs/2008.11257v1,1,Machine Translation,The Impact of Indirect Machine Translation on Sentiment Classification
+q16,http://arxiv.org/abs/1912.00741v1,1,Sentiment Analysis,SemEval-2017 Task 4: Sentiment Analysis in Twitter
+q16,http://arxiv.org/abs/2605.01317v1,1,Sentiment Analysis,Sentiment Analysis of Mobile Legends App Reviews Using Machine Learning and LSTM-Based Deep Learning Models
+q16,http://arxiv.org/abs/2309.16234v1,1,Sentiment Analysis,Analyzing Political Figures in Real-Time: Leveraging YouTube Metadata for Sentiment Analysis
+q17,http://arxiv.org/abs/1509.08644v1,2,Machine Translation,Neural-based machine translation for medical text domain. Based on European Medicines Agency leaflet texts
+q17,http://arxiv.org/abs/2408.16440v2,2,Machine Translation,Instruction-tuned Large Language Models for Machine Translation in the Medical Domain
+q17,http://arxiv.org/abs/2503.16513v1,2,Summarization,Medifact at PerAnsSumm 2025: Leveraging Lightweight Models for Perspective-Specific Summarization of Clinical Q&A Forums
+q17,http://arxiv.org/abs/cs/0504061v1,2,Summarization,Summarization from Medical Documents: A Survey
+q17,http://arxiv.org/abs/1908.02285v1,2,Summarization,Text Summarization in the Biomedical Domain
+q17,http://arxiv.org/abs/2303.10328v1,2,Summarization,Revisiting Automatic Question Summarization Evaluation in the Biomedical Domain
+q17,http://arxiv.org/abs/2412.16976v3,2,Named Entity Recognition,On Fusing ChatGPT and Ensemble Learning in Discon-tinuous Named Entity Recognition in Health Corpora
+q17,http://arxiv.org/abs/1308.1004v3,2,Named Entity Recognition,Boundary identification of events in clinical named entity recognition
+q17,http://arxiv.org/abs/2510.04001v1,2,Named Entity Recognition,Named Entity Recognition in COVID-19 tweets with Entity Knowledge Augmentation
+q17,http://arxiv.org/abs/2011.01504v1,2,Named Entity Recognition,BioNerFlair: biomedical named entity recognition using flair embedding and sequence tagger
+q17,http://arxiv.org/abs/2609.00832v1,2,Named Entity Recognition,TWIX: a Two-Stage Approach for End-To-End Named Entity Recognition and Relation Extraction
+q17,http://arxiv.org/abs/2504.21016v2,2,Named Entity Recognition,Nested Named-Entity Recognition on Vietnamese COVID-19: Dataset and Experiments
+q17,http://arxiv.org/abs/2105.14013v1,2,Question Answering,Feature extraction and evaluation for BioMedical Question Answering
+q17,http://arxiv.org/abs/2002.01984v1,2,Question Answering,"UNCC Biomedical Semantic Question Answering Systems. BioASQ: Task-7B, Phase-B"
+q17,http://arxiv.org/abs/1805.06816v1,2,Question Answering,Annotating Electronic Medical Records for Question Answering
+q17,http://arxiv.org/abs/1801.02832v1,2,Question Answering,Biomedical Question Answering via Weighted Neural Network Passage Retrieval
+q17,http://arxiv.org/abs/2510.18468v1,2,Question Answering,IMB: An Italian Medical Benchmark for Question Answering
+q17,http://arxiv.org/abs/2204.07469v1,2,Question Answering,Mixture of Experts for Biomedical Question Answering
+q17,http://arxiv.org/abs/2509.20461v1,1,Summarization,Document Summarization with Conformal Importance Guarantees
+q17,http://arxiv.org/abs/1608.06757v1,1,Named Entity Recognition,Robust Named Entity Recognition in Idiosyncratic Domains
+q17,http://arxiv.org/abs/2308.07791v1,1,Named Entity Recognition,Informed Named Entity Recognition Decoding for Generative Language Models
+q17,http://arxiv.org/abs/2203.14710v1,1,Named Entity Recognition,Hierarchical Transformer Model for Scientific Named Entity Recognition
+q17,http://arxiv.org/abs/2208.14627v1,1,Named Entity Recognition,Application of Data Encryption in Chinese Named Entity Recognition
+q17,http://arxiv.org/abs/1809.08386v1,1,Named Entity Recognition,A Byte-sized Approach to Named Entity Recognition
+q17,http://arxiv.org/abs/2203.01322v4,1,Question Answering,"Recent, rapid advancement in visual question answering architecture: a review"
+q17,http://arxiv.org/abs/2212.00975v2,1,Question Answering,Relation-Aware Language-Graph Transformer for Question Answering
+q18,http://arxiv.org/abs/1912.02047v2,2,Machine Translation,Neural Machine Translation: A Review and Survey
+q18,http://arxiv.org/abs/1911.12798v1,2,Machine Translation,Multimodal Machine Translation through Visuals and Speech
+q18,http://arxiv.org/abs/2202.03086v4,2,Machine Translation,Machine Translation from Signed to Spoken Languages: State of the Art and Challenges
+q18,http://arxiv.org/abs/2305.04853v2,2,Summarization,The Current State of Summarization
+q18,http://arxiv.org/abs/2504.08024v3,2,Summarization,Summarizing Speech: A Comprehensive Survey
+q18,http://arxiv.org/abs/1812.10549v1,2,Summarization,Automatic Summarization of Natural Language
+q18,http://arxiv.org/abs/2211.11548v2,2,Summarization,Survey of Query-based Text Summarization
+q18,http://arxiv.org/abs/cs/0504061v1,2,Summarization,Summarization from Medical Documents: A Survey
+q18,http://arxiv.org/abs/2305.11231v2,2,Summarization,Recent Trends in Unsupervised Summarization
+q18,http://arxiv.org/abs/1908.02285v1,2,Summarization,Text Summarization in the Biomedical Domain
+q18,http://arxiv.org/abs/2204.09519v1,2,Summarization,A Survey on Neural Abstractive Summarization Methods and Factual Consistency of Summarization
+q18,http://arxiv.org/abs/2508.09516v1,2,Sentiment Analysis,"Cross-lingual Aspect-Based Sentiment Analysis: A Survey on Tasks, Approaches, and Challenges"
+q18,http://arxiv.org/abs/2302.04359v1,2,Sentiment Analysis,Sentiment analysis and opinion mining on educational data: A survey
+q18,http://arxiv.org/abs/1809.02782v2,2,Sentiment Analysis,Sentiment analysis for Arabic language: A brief survey of approaches and techniques
+q18,http://arxiv.org/abs/2406.08068v2,2,Sentiment Analysis,Large Language Models Meet Text-Centric Multimodal Sentiment Analysis: A Survey
+q18,http://arxiv.org/abs/2305.07611v3,2,Sentiment Analysis,Multimodal Sentiment Analysis: A Survey
+q18,http://arxiv.org/abs/1405.2584v1,2,Sentiment Analysis,Sentiment Analysis: A Survey
+q18,http://arxiv.org/abs/2502.03827v1,2,Sentiment Analysis,"A comprehensive survey of contemporary Arabic sentiment analysis: Methods, Challenges, and Future Directions"
+q18,http://arxiv.org/abs/2005.12240v1,2,Sentiment Analysis,A review of sentiment analysis research in Arabic language
+q18,http://arxiv.org/abs/1801.07883v2,2,Sentiment Analysis,Deep Learning for Sentiment Analysis : A Survey
+q18,http://arxiv.org/abs/1304.4520v1,2,Sentiment Analysis,Sentiment Analysis : A Literature Survey
+q18,http://arxiv.org/abs/2306.03608v1,2,Sentiment Analysis,A Survey of Quantum-Cognitively Inspired Sentiment Analysis Models
+q18,http://arxiv.org/abs/2006.04611v1,2,Sentiment Analysis,A Comprehensive Survey on Aspect Based Sentiment Analysis
+q18,http://arxiv.org/abs/1407.2918v1,2,Named Entity Recognition,A Survey of Named Entity Recognition in Assamese and other Indian Languages
+q18,http://arxiv.org/abs/2310.19055v2,2,Named Entity Recognition,A Few-Shot Learning Focused Survey on Recent Named Entity Recognition and Relation Classification Methods
+q18,http://arxiv.org/abs/2411.05057v1,2,Named Entity Recognition,A Brief History of Named Entity Recognition
+q18,http://arxiv.org/abs/2209.01621v3,2,Question Answering,Interactive Question Answering Systems: Literature Review
+q18,http://arxiv.org/abs/1904.05276v1,2,Question Answering,Advances in Natural Language Question Answering: A Review
+q18,http://arxiv.org/abs/2112.13634v1,2,Question Answering,A Survey on non-English Question Answering Dataset
+q18,http://arxiv.org/abs/2203.01322v4,2,Question Answering,"Recent, rapid advancement in visual question answering architecture: a review"
+q18,http://arxiv.org/abs/2301.13298v1,1,Summarization,LongEval: Guidelines for Human Evaluation of Faithfulness in Long-form Summarization
+q18,http://arxiv.org/abs/2010.01429v1,1,Sentiment Analysis,Aspect-Based Sentiment Analysis in Education Domain
+q18,http://arxiv.org/abs/1710.01492v1,1,Sentiment Analysis,Semantic Sentiment Analysis of Twitter Data
+q18,http://arxiv.org/abs/1710.06536v1,1,Sentiment Analysis,Basic tasks of sentiment analysis
+q18,http://arxiv.org/abs/1411.4825v1,1,Question Answering,Cognitive Systems and Question Answering
+q19,http://arxiv.org/abs/1809.00357v1,2,Machine Translation,Trivial Transfer Learning for Low-Resource Neural Machine Translation
+q19,http://arxiv.org/abs/1707.09050v1,2,Machine Translation,A Shared Task on Bandit Learning for Machine Translation
+q19,http://arxiv.org/abs/1809.00068v1,2,Machine Translation,Denoising Neural Machine Translation Training with Trusted Data and Online Data Selection
+q19,http://arxiv.org/abs/1805.02282v1,2,Machine Translation,Multi-Domain Neural Machine Translation
+q19,http://arxiv.org/abs/1907.03060v1,2,Machine Translation,Exploiting Out-of-Domain Parallel Data through Multilingual Transfer Learning for Low-Resource Neural Machine Translation
+q19,http://arxiv.org/abs/2208.05909v1,2,Machine Translation,Domain-Specific Text Generation for Machine Translation
+q19,http://arxiv.org/abs/1809.05218v4,2,Machine Translation,Freezing Subnetworks to Analyze Domain Adaptation in Neural Machine Translation
+q19,http://arxiv.org/abs/1707.07062v1,2,Summarization,A Pilot Study of Domain Adaptation Effect for Neural Abstractive Summarization
+q19,http://arxiv.org/abs/2210.09474v1,2,Summarization,Leveraging Non-dialogue Summaries for Dialogue Summarization
+q19,http://arxiv.org/abs/2304.04703v1,2,Sentiment Analysis,Transfer Learning for Low-Resource Sentiment Analysis
+q19,http://arxiv.org/abs/2210.05790v1,2,Sentiment Analysis,Transfer Learning with Joint Fine-Tuning for Multimodal Sentiment Analysis
+q19,http://arxiv.org/abs/2405.01586v1,2,Sentiment Analysis,Transfer Learning and Transformer Architecture for Financial Sentiment Analysis
+q19,http://arxiv.org/abs/1608.06757v1,2,Named Entity Recognition,Robust Named Entity Recognition in Idiosyncratic Domains
+q19,http://arxiv.org/abs/2203.14738v1,2,Named Entity Recognition,Using Domain Knowledge for Low Resource Named Entity Recognition
+q19,http://arxiv.org/abs/2608.00984v1,2,Named Entity Recognition,Unsupervised Multidomain Approaches to Named Entity Recognition with Small Datasets
+q19,http://arxiv.org/abs/2402.18209v1,2,Named Entity Recognition,DANSK and DaCy 2.6.0: Domain Generalization of Danish Named Entity Recognition
+q19,http://arxiv.org/abs/1610.09914v1,2,Named Entity Recognition,Named Entity Recognition for Novel Types by Transfer Learning
+q19,http://arxiv.org/abs/1911.06161v2,2,Named Entity Recognition,Enhanced Meta-Learning for Cross-lingual Named Entity Recognition with Minimal Resources
+q19,http://arxiv.org/abs/1912.02145v1,2,Question Answering,An Exploration of Data Augmentation and Sampling Techniques for Domain-Agnostic Question Answering
+q19,http://arxiv.org/abs/1708.02267v2,2,Question Answering,ISS-MULT: Intelligent Sample Selection for Multi-Task Learning in Question Answering
+q19,http://arxiv.org/abs/1712.04853v3,1,Machine Translation,A User-Study on Online Adaptation of Neural Machine Translation to Human Post-Edits
+q19,http://arxiv.org/abs/2408.16440v2,1,Machine Translation,Instruction-tuned Large Language Models for Machine Translation in the Medical Domain
+q19,http://arxiv.org/abs/1805.11213v2,1,Machine Translation,Bi-Directional Neural Machine Translation with Synthetic Parallel Data
+q19,http://arxiv.org/abs/1805.04453v1,1,Machine Translation,Bootstrapping Multilingual Intent Models via Machine Translation for Dialog Automation
+q19,http://arxiv.org/abs/1909.07342v1,1,Machine Translation,Multilingual Neural Machine Translation for Zero-Resource Languages
+q19,http://arxiv.org/abs/1903.11437v1,1,Machine Translation,Using Monolingual Data in Neural Machine Translation: a Systematic Study
+q19,http://arxiv.org/abs/2504.02674v1,1,Machine Translation,Limitations of Religious Data and the Importance of the Target Domain: Towards Machine Translation for Guinea-Bissau Creole
+q19,http://arxiv.org/abs/2406.07970v3,1,Machine Translation,Guiding In-Context Learning of LLMs through Quality Estimation for Machine Translation
+q19,http://arxiv.org/abs/2406.05360v1,1,Summarization,Flexible and Adaptable Summarization via Expertise Separation
+q19,http://arxiv.org/abs/2309.02045v2,1,Sentiment Analysis,Enhance Multi-domain Sentiment Analysis of Review Texts through Prompting Strategies
+q19,http://arxiv.org/abs/2202.01924v3,1,Sentiment Analysis,Zero-Shot Aspect-Based Sentiment Analysis
+q19,http://arxiv.org/abs/2110.05892v1,1,Named Entity Recognition,Investigation on Data Adaptation Techniques for Neural Named Entity Recognition
+q19,http://arxiv.org/abs/2310.11769v1,1,Named Entity Recognition,Annotated Job Ads with Named Entity Recognition
+q19,http://arxiv.org/abs/2412.02228v1,1,Named Entity Recognition,BANER: Boundary-Aware LLMs for Few-Shot Named Entity Recognition
+q19,http://arxiv.org/abs/2304.03952v1,1,Named Entity Recognition,MphayaNER: Named Entity Recognition for Tshivenda
+q19,http://arxiv.org/abs/2311.07161v1,1,Named Entity Recognition,Developing a Named Entity Recognition Dataset for Tagalog
+q19,http://arxiv.org/abs/1911.09812v1,1,Named Entity Recognition,Zero-Resource Cross-Lingual Named Entity Recognition
+q19,http://arxiv.org/abs/1812.06158v1,1,Named Entity Recognition,Few-shot classification in Named Entity Recognition Task
+q19,http://arxiv.org/abs/2201.09997v1,1,Named Entity Recognition,"Razmecheno: Named Entity Recognition from Digital Archive of Diaries ""Prozhito"""
+q19,http://arxiv.org/abs/2501.18750v1,1,Named Entity Recognition,Revisiting Projection-based Data Transfer for Cross-Lingual Named Entity Recognition in Low-Resource Languages
+q19,http://arxiv.org/abs/1707.06378v1,1,Question Answering,Large-Scale Goodness Polarity Lexicons for Community Question Answering
+q19,http://arxiv.org/abs/1706.06749v1,1,Question Answering,Cross-language Learning with Adversarial Neural Networks: Application to Community Question Answering
+q19,http://arxiv.org/abs/2507.23334v2,1,Question Answering,MUST-RAG: MUSical Text Question Answering with Retrieval Augmented Generation
+q20,http://arxiv.org/abs/1803.07724v1,2,Question Answering,Attention on Attention: Architectures for Visual Question Answering (VQA)
+q20,http://arxiv.org/abs/1909.09192v1,2,Question Answering,Learning Sparse Mixture of Experts for Visual Question Answering
+q20,http://arxiv.org/abs/2305.14882v2,2,Question Answering,Dynamic Clue Bottlenecks: Towards Interpretable-by-Design Visual Question Answering
+q20,http://arxiv.org/abs/1708.02711v1,2,Question Answering,Tips and Tricks for Visual Question Answering: Learnings from the 2017 Challenge
+q20,http://arxiv.org/abs/1906.10169v2,2,Question Answering,RUBi: Reducing Unimodal Biases in Visual Question Answering
+q20,http://arxiv.org/abs/2607.14682v1,2,Question Answering,"Stop Thinking, Start Looking: Efficient Post-Training for Multimodal Document Question Answering via Reasoning-Free Alignment"
+q20,http://arxiv.org/abs/2408.07303v2,2,Question Answering,Enhancing Visual Question Answering through Ranking-Based Hybrid Training and Multimodal Fusion
+q20,http://arxiv.org/abs/2008.00544v1,2,Question Answering,Video Question Answering on Screencast Tutorials
+q20,http://arxiv.org/abs/1707.06355v1,2,Question Answering,Video Question Answering via Attribute-Augmented Attention Network Learning
+q20,http://arxiv.org/abs/1705.01253v1,2,Question Answering,The Forgettable-Watcher Model for Video Question Answering
+q20,http://arxiv.org/abs/1705.06824v2,2,Question Answering,Learning Convolutional Text Representations for Visual Question Answering
+q20,http://arxiv.org/abs/1705.00464v2,2,Question Answering,Speech-Based Visual Question Answering
+q20,http://arxiv.org/abs/2302.11752v5,2,Question Answering,EVJVQA Challenge: Multilingual Visual Question Answering
+q20,http://arxiv.org/abs/2101.06399v2,2,Question Answering,Latent Variable Models for Visual Question Answering
+q20,http://arxiv.org/abs/1603.01417v1,2,Question Answering,Dynamic Memory Networks for Visual and Textual Question Answering
+q20,http://arxiv.org/abs/2203.01322v4,2,Question Answering,"Recent, rapid advancement in visual question answering architecture: a review"
+q20,http://arxiv.org/abs/2007.01780v1,2,Question Answering,Visual Question Answering as a Multi-Task Problem
+q20,http://arxiv.org/abs/2403.19454v1,2,Question Answering,JDocQA: Japanese Document Question Answering Dataset for Generative Language Models
+q20,http://arxiv.org/abs/2309.16511v1,2,Question Answering,Toloka Visual Question Answering Benchmark
+q20,http://arxiv.org/abs/1912.01046v2,2,Question Answering,TutorialVQA: Question Answering Dataset for Tutorial Videos
+q20,http://arxiv.org/abs/2209.01621v3,1,Question Answering,Interactive Question Answering Systems: Literature Review
+q20,http://arxiv.org/abs/2305.03971v3,1,Question Answering,Adaptive loose optimization for robust question answering
+q20,http://arxiv.org/abs/1810.12698v1,1,Question Answering,Compositional Attention Networks for Interpretability in Natural Language Question Answering

@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    image: arxiv-search-phase2
+    ports:
+      - "8501:8501"
