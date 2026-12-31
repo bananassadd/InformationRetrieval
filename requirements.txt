@@ -13,3 +13,4 @@ scikit-learn
 lightgbm
 sentencepiece
 sacremoses
+python-docx

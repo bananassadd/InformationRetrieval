@@ -1,5 +1,6 @@
 """Builds phase2_report.pdf from eval_data/results.json and eval_data/bonus_*.json.   Usage: python make_phase2_report.py"""
 import json
+from textwrap import shorten
 from xml.sax.saxutils import escape
 
 import matplotlib
@@ -174,7 +175,7 @@ def case(qid, text, moved, header):
              f"MAP {val(BASE, qid, 'MAP'):.2f} > {val(BEST, qid, 'MAP'):.2f}. " + text)]
     rows = [[header, "Grade", "Fusion rank", "Learned rank", "Largest contributions"]]
     for t in [t for t in q["top_learned"] if moved(t)][:3]:
-        rows.append([cell(t["title"][:95]), t["grade"], t["rrf_rank"], t["learned_rank"],
+        rows.append([cell(shorten(t["title"], 95, placeholder="...")), t["grade"], t["rrf_rank"], t["learned_rank"],
                      cell(", ".join(f"{n} {c:+.2f}" for n, c, _ in t["why"][:3]))])
     return out + [tbl(rows, [6.9, 1.2, 1.9, 2.0, 5.1], left=(0, 4)), Spacer(1, 4)]
 
@@ -282,6 +283,7 @@ def footer(c, d):
     c.setFont("Helvetica", 7.5); c.setFillColor(colors.HexColor(MUTED)); c.drawRightString(A4[0] - 2 * cm, 1 * cm, str(d.page))
 
 
-SimpleDocTemplate("phase2_report.pdf", pagesize=A4, leftMargin=1.9 * cm, rightMargin=1.9 * cm, topMargin=1.7 * cm, bottomMargin=1.7 * cm,
-                  title="Phase 2 - Does learning to rank help?", author="").build(E, onFirstPage=footer, onLaterPages=footer)
-print("phase2_report.pdf written")
+if __name__ == "__main__":
+    SimpleDocTemplate("phase2_report.pdf", pagesize=A4, leftMargin=1.9 * cm, rightMargin=1.9 * cm, topMargin=1.7 * cm, bottomMargin=1.7 * cm,
+                      title="Phase 2 - Does learning to rank help?", author="").build(E, onFirstPage=footer, onLaterPages=footer)
+    print("phase2_report.pdf written")
