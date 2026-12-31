@@ -39,7 +39,7 @@ on some queries, mostly by trusting title matches too much. See [phase2_report.p
 
 Both switches are off by default, so the fusion / learned comparison is not affected. Multi-modal retrieval is not included.
 Details and failures: section 9 of the report. To re-run, outside Docker: `python -m bonus.evaluate` (downloads a 470 MB comparison model).
-Tests: `python test_ltr.py`, `python test_bonus.py`.
+Tests: `python test_ltr.py`, `python test_bonus.py`, `python test_app.py`.
 
 ## Retrain and re-evaluate
 

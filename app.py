@@ -210,7 +210,7 @@ if query_input and (from_arabic or su.tokenize(query_input)):
         words = [w for w in qs.tokens if w not in STOPWORDS] or qs.tokens
         snippet = su.highlight(su.make_snippet(engine.documents[d], words), words)
         direction, change = rank_change(rank, other_rank[d], other_name)
-        verdict = ""
+        verdict = ""        # stays on the line of the last badge: a blank line would make Markdown print "</div>"
         if truth:
             grade = truth[1].get(d, 0)
             verdict = f'<span class="badge-truth g{grade}">{["Not relevant", "Partly relevant", "Relevant"][grade]}</span>'
@@ -227,8 +227,7 @@ if query_input and (from_arabic or su.tokenize(query_input)):
                 <span class="badge-score">Score: {main[d]:.4f}</span>
                 <span class="badge-change {direction}">{change}</span>
                 <span class="badge-score">BM25: {qs.bm25[d]:.2f}</span>
-                <span class="badge-score">Dense: {qs.dense[d]:.3f}</span>
-                {verdict}
+                <span class="badge-score">Dense: {qs.dense[d]:.3f}</span>{verdict}
             </div>
         </div>
         """, unsafe_allow_html=True)
