@@ -24,10 +24,11 @@ class LearnedRanker:
         """(query info, {doc: grade}) when this is one of the 20 evaluation queries, else None."""
         return self.truth.get(su.normalize(raw_query))
 
-    def score(self, qs):
+    def score(self, qs, held_out_for=None):
         """(scores, contributions, feature values). An evaluation query is ranked by the model that was
-        trained WITHOUT it, so the GUI shows the same honest ranking as the report."""
-        held_out = self.folds.get(su.normalize(qs.raw))
+        trained WITHOUT it, so the GUI shows the same honest ranking as the report.
+        `held_out_for` names the evaluation query when qs is a translation of it."""
+        held_out = self.folds.get(su.normalize(held_out_for or qs.raw))
         model = models.MODELS[self.info["name"]]().load(held_out) if held_out else self.model
         X = self.fx.matrix(qs)
         return model.predict(X), model.contributions(X), X

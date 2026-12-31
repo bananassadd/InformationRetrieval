@@ -1,4 +1,4 @@
-"""Builds phase2_report.pdf from eval_data/results.json.   Usage: python make_phase2_report.py"""
+"""Builds phase2_report.pdf from eval_data/results.json and eval_data/bonus_*.json.   Usage: python make_phase2_report.py"""
 import json
 from xml.sax.saxutils import escape
 
@@ -206,15 +206,76 @@ for g, v in R["ablation"].items():
     rows.append([g] + [f"{avg(v, m):.3f}" for m in ("P@10", "MAP", "nDCG@10")] + [f"{avg(v, 'nDCG@10') - held:+.3f}"])
 E += [tbl(rows, [3.5, 2.2, 2.2, 2.4, 3.8]), Spacer(1, 5),
       P("The two Phase 1 retrievers carry the model: without either one, most of the gain over fusion is lost. Learning to rank here is a better way of <i>combining</i> BM25 and dense retrieval with evidence about where words match, not a replacement for them. "
-        "The overlap, phrase, field and length groups each add a small amount that is within the noise of 20 queries; we keep them because they cost almost nothing and make the explanations concrete."),
-      P("9. Limitations", H2),
+        "The overlap, phrase, field and length groups each add a small amount that is within the noise of 20 queries; we keep them because they cost almost nothing and make the explanations concrete.")]
+
+# ---------- optional track ----------
+AR, DV, SE = (json.load(open(f"eval_data/bonus_{n}.json", encoding="utf-8")) for n in ("arabic", "diversity", "session"))
+from bonus.rerank import BETA, LAMBDA, POOL
+sg = lambda x: f"{x['diff']:+.3f}, 95% interval {x['low']:+.3f} to {x['high']:+.3f}, p = {x['p']:.3f}"
+arv = lambda name, qid, m="P@10": AR["rows"][name][AR["ids"].index(qid)][m]
+dv = {x["lam"]: x["rows"] for x in DV["sweep"]}
+se = {x["beta"]: x for x in SE["sweep"]}
+dm = lambda lam, m, ks: float(np.mean([dv[lam][k][m] for k in ks]))
+# hand-written claims below must still hold
+assert AR["texts"]["q14"]["translation"].startswith("Talking") and arv("translate", "q14") < .5
+assert AR["stats"]["translate > translate_glossary"]["diff"] <= 0 and AR["stats"]["multilingual > translate"]["p"] < .05
+assert DV["stats"]["alpha-nDCG"]["p"] > .05 and DV["stats"]["similarity"]["p"] < .05
+assert SE["stats"]["match"]["p"] < .05 and SE["stats"]["wrong"]["diff"] < 0
+assert dv[LAMBDA]["q18"]["P@10"] > dv[1.0]["q18"]["P@10"] and dv[LAMBDA]["q09"]["P@10"] < dv[1.0]["q09"]["P@10"]
+
+E += [P("9. Optional track: Arabic search, diversity and session personalization", H2),
+      P("Three of the four optional topics are built into the GUI. Multi-modal retrieval is not: our corpus stores text only. "
+        "Diversity and personalization are switches that are <b>off</b> by default, so nothing in sections 1 to 8 is affected by them."),
+      P("9.1 Arabic queries over English papers", H3),
+      P(f"An Arabic query is translated to English by a small neural model (OPUS-MT) and then takes the normal route. We translated {len(AR['ids'])} of the 20 queries into Arabic; "
+        "the relevant papers stay the same, so the same judgments apply. The four acronym queries (MSA, KB, CRF, IR) are left out because they are written in Latin letters in Arabic text too."),
+      P(f"Table 9 - Arabic search, mean over {len(AR['ids'])} queries (learned rankings are held out)", SM)]
+rows = [["Query", "Method"] + METRICS]
+for lang, n, label in (("English", "english", "Learned ranking (upper reference)"), ("Arabic", "arabic_raw", "Phase 1 dense model, no translation"),
+                       ("Arabic", "multilingual", "Multilingual dense model"), ("Arabic", "translate_fusion", "Translate, then Phase 1 fusion"),
+                       ("Arabic", "translate", "Translate, then learned (in the GUI)"), ("Arabic", "translate_glossary", "Same, plus a glossary of field terms")):
+    rows.append([lang, label] + [f"{avg(AR['rows'][n], m):.3f}" for m in METRICS])
+E += [tbl(rows, [1.6, 6.1, 1.7, 1.9, 1.9, 1.7, 1.9], left=(0, 1), bold_rows=(5,)), Spacer(1, 5),
+      P(f"<b>Why translation.</b> BM25 and most of our features need English words; a multilingual embedding alone gives up all of them. Translating beats it clearly on nDCG@10 ({sg(AR['stats']['multilingual > translate'])}), "
+        f"and the learned ranker still beats fusion on translated queries ({sg(AR['stats']['translate_fusion > translate'])}). Compared with the English queries, Arabic costs {-AR['stats']['english > translate']['diff']:.3f} nDCG@10 (p = {AR['stats']['english > translate']['p']:.3f})."),
+      P(f"<b>Failure.</b> The one-word query for 'speech' (q14) is translated as 'Talking.', and P@10 falls from {arv('english', 'q14'):.1f} to {arv('translate', 'q14'):.1f}. One word gives the translator no context. "
+        f"<b>Tried and rejected:</b> the translator misses field terms ('named entities' becomes 'entities designated'), so we added the correct English terms from a glossary. "
+        f"It did not help ({AR['stats']['translate > translate_glossary']['diff']:+.3f} nDCG@10), so the GUI does not use it."),
+      P("<b>Limits.</b> The Arabic queries were written with an AI assistant in Modern Standard Arabic, without typos, even where the English query is noisy. Dialect and misspelled Arabic were not tested."),
+      P("9.2 Diversity-aware re-ranking", H3),
+      P(f"Maximal Marginal Relevance picks the top 10 one by one from the best {POOL} papers: score = {LAMBDA} x relevance - {1 - LAMBDA:.1f} x similarity to the closest paper already picked. "
+        f"alpha-nDCG rewards relevant papers from sub-topics not yet shown; it is computed on the {len(DV['cross'])} queries whose relevant papers span at least three sub-topics. The other columns use all 20 queries."),
+      P(f"Table 10 - effect of the diversity weight (lambda = 1 is no diversity, {LAMBDA} is used in the GUI)", SM)]
+rows = [["lambda", "alpha-nDCG@10", "Relevant sub-topics in top 10", "Similarity within top 10", "P@10", "nDCG@10"]]
+for lam in dv:
+    rows.append([f"{lam:.1f}", f"{dm(lam, 'alpha-nDCG', DV['cross']):.3f}", f"{dm(lam, 'topics', DV['cross']):.2f}"] + [f"{dm(lam, m, list(dv[lam])):.3f}" for m in ("similarity", "P@10", "nDCG@10")])
+E += [tbl(rows, [1.6, 2.7, 4.6, 3.9, 2.0, 2.2], bold_rows=(list(dv).index(LAMBDA) + 1,)), Spacer(1, 5),
+      P(f"<b>Result: small.</b> The results become less alike (similarity {DV['stats']['similarity']['diff']:+.3f}, p = {DV['stats']['similarity']['p']:.3f}), but the alpha-nDCG gain is <b>not significant</b> "
+        f"({sg(DV['stats']['alpha-nDCG'])}), and neither is the nDCG@10 cost ({DV['stats']['nDCG@10']['diff']:+.3f}). The learned ranking already covers {dm(1.0, 'topics', DV['cross']):.1f} of 5 sub-topics on these queries, so little is left to gain. "
+        f"It helps q18 (P@10 {dv[1.0]['q18']['P@10']:.1f} > {dv[LAMBDA]['q18']['P@10']:.1f}) and hurts q09 ({dv[1.0]['q09']['P@10']:.1f} > {dv[LAMBDA]['q09']['P@10']:.1f}), where a different paper is simply a less relevant one. "
+        "Below 0.6 relevance drops quickly."),
+      P("9.3 Session personalization", H3),
+      P(f"The session profile is the average embedding of the user's last five queries, newer ones counting more, and of papers marked 'More like this'. The best {POOL} papers are re-ordered by {1 - BETA:.1f} x relevance + {BETA} x similarity to the profile. "
+        "The profile lives in memory only and can be cleared with a button."),
+      P(f"We have no real users, so we <b>simulate</b> them: each of {len(SE['users'])} simulated users types a query that spans several sub-topics but cares about one of them, and has made two earlier searches about it, such as 'text summarization' before 'speech'. "
+        "For this user, only the relevant papers of that sub-topic count."),
+      P(f"Table 11 - nDCG@10 by weight of the session (0 is no personalization, {BETA} is used in the GUI)", SM)]
+rows = [["Session weight", "Session matches the need", "Session about another sub-topic", "All relevant papers count"]]
+for beta, x in se.items():
+    rows.append([f"{beta:.1f}"] + [f"{np.mean(x[n]):.3f}" for n in ("match", "wrong", "whole")])
+E += [tbl(rows, [2.9, 4.6, 5.2, 4.3], bold_rows=(list(se).index(BETA) + 1,)), Spacer(1, 5),
+      P(f"<b>It helps when the session fits, and hurts when it does not.</b> Averaged per query, a matching session adds {sg(SE['stats']['match'])}. When the user has moved on to another sub-topic, the old session changes it by {sg(SE['stats']['wrong'])}. "
+        f"Larger weights look better in the first column but at least double the damage in the others, so we kept {BETA} and left the switch to the user. "
+        "The simulation is optimistic: earlier searches name the sub-topic directly, and the target papers are defined by the same sub-topic labels."),
+      P("The weights 0.7 and 0.3 were set before the evaluation and not tuned on it.")]
+E += [P("10. Limitations", H2),
       P("- 20 queries is a small sample. The intervals in Table 4 are wide, and a 21st query could behave differently.<br/>"
         "- Relevance comes from one AI-assisted judge reading titles and abstracts (section 2).<br/>"
         "- Queries were written after looking at the corpus, which guarantees 20 relevant papers but favours needs the corpus covers well.<br/>"
         "- Both rankers score all 494 papers. A larger corpus would need a candidate stage first, and Recall would then depend on it."),
-      P("10. Reproduce", H2),
+      P("11. Reproduce", H2),
       P("<font face='Courier'>python eval_data/build_qrels.py</font>, then <font face='Courier'>python -m ltr.train</font> (about 20 seconds after the first start), then "
-        "<font face='Courier'>python make_phase2_report.py</font>. Seeds are fixed. All numbers in this report are read from <font face='Courier'>eval_data/results.json</font>.")]
+        "<font face='Courier'>python -m bonus.evaluate</font> (section 9), then <font face='Courier'>python make_phase2_report.py</font>. Seeds are fixed. All numbers in this report are read from <font face='Courier'>eval_data/results.json</font> and <font face='Courier'>eval_data/bonus_*.json</font>.")]
 
 
 def footer(c, d):

@@ -12,7 +12,7 @@ Needs only [Docker](https://docs.docker.com/get-docker/).
 git clone https://github.com/bananassadd/InformationRetrieval.git && cd InformationRetrieval && docker compose up --build
 ```
 
-Open **http://localhost:8501**. The first build downloads PyTorch and the embedding model and embeds the corpus, so it
+Open **http://localhost:8501**. The first build downloads PyTorch, the embedding model and the Arabic translation model, and embeds the corpus, so it
 takes several minutes. Later starts need no internet.
 
 **Demo video:** _add link here_
@@ -28,6 +28,18 @@ Mean over 20 judged queries. The learned ranker is always tested on a query it w
 
 The nDCG@10, MAP and Recall@10 gains are significant at 5%; the P@10 and Recall@50 gains are not. Learning to rank hurts
 on some queries, mostly by trusting title matches too much. See [phase2_report.pdf](phase2_report.pdf).
+
+## Optional advanced track
+
+| Feature | Try it | Result |
+|---|---|---|
+| **Arabic search** (`bonus/arabic.py`) | Search `تحليل المشاعر في تويتر` | nDCG@10 0.813, against 0.877 for the same queries in English and 0.518 for a multilingual embedding model |
+| **Diversity** (`bonus/rerank.py`, MMR) | Search `litrature survay and reveiw papers`, turn on **Diversify results** | Results are less alike; the gain in sub-topic coverage is small and not significant |
+| **Session personalization** (`bonus/rerank.py`) | Search `text summarization`, then `speech`, turn on **Personalize from my session** | Helps when earlier searches match the need (+0.160 nDCG@10 for simulated users), hurts when they do not (-0.061) |
+
+Both switches are off by default, so the fusion / learned comparison is not affected. Multi-modal retrieval is not included.
+Details and failures: section 9 of the report. To re-run, outside Docker: `python -m bonus.evaluate` (downloads a 470 MB comparison model).
+Tests: `python test_ltr.py`, `python test_bonus.py`.
 
 ## Retrain and re-evaluate
 

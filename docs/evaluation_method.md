@@ -22,3 +22,5 @@ python make_phase2_report.py
 **Protocol:** leave-one-query-out. Each query is ranked by a model trained on the other 19.
 
 **Metrics:** P@10, Recall@10, Recall@50, MAP (both grades count as relevant), nDCG@10 (gain 2^grade - 1).
+
+**Optional track:** `python -m bonus.evaluate` writes `eval_data/bonus_arabic.json`, `bonus_diversity.json` and `bonus_session.json`. It reuses the same judgments and held-out models. Arabic queries are in `eval_data/queries_ar.json`; simulated sessions are the `SESSIONS` table in `bonus/evaluate.py`.

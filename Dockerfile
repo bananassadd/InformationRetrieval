@@ -13,6 +13,10 @@ RUN pip install --no-cache-dir -r requirements-docker.txt
 # Download the embedding model and embed the corpus now, so the container starts without internet access
 COPY engine.py search_utils.py cleaned_arxiv_corpus.csv ./
 RUN python -c "from engine import SearchEngine; SearchEngine()"
+# The Arabic translation model, at the exact version pinned in bonus/arabic.py
+COPY bonus/ bonus/
+COPY ltr/__init__.py ltr/data.py ltr/features.py ltr/
+RUN python -c "from bonus.arabic import Translator; print(Translator().translate('\u0627\u0644\u062a\u0631\u062c\u0645\u0629'))"
 ENV HF_HUB_OFFLINE=1
 
 COPY . .

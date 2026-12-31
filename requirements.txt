@@ -11,3 +11,5 @@ reportlab
 matplotlib
 scikit-learn
 lightgbm
+sentencepiece
+sacremoses

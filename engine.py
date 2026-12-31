@@ -34,6 +34,7 @@ class QueryState:
     rrf: np.ndarray
     weighted: np.ndarray
     title_dense: np.ndarray = field(default=None)
+    vec: np.ndarray = field(default=None)      # query embedding, used by the session profile
 
 
 class SearchEngine:
@@ -86,7 +87,7 @@ class SearchEngine:
         b, d = bm25.tolist(), dense.tolist()
         return QueryState(raw_query, tokens, shown, corrections, expansions, su.extract_phrases(raw_query),
                           bm25, dense, np.array(su.rrf(b, d, k=60)), np.array(su.weighted(b, d, alpha=0.5)),
-                          (self.title_emb @ q).astype(float))
+                          (self.title_emb @ q).astype(float), q)
 
     def phase1_scores(self, qs, mode="Hybrid (RRF)"):
         """Final Phase 1 score per document, including the unquoted exact-phrase bonus."""

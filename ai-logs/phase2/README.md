@@ -7,6 +7,7 @@ Claude was given the assignment text and the Phase 1 repository, and produced th
 - the 20 evaluation queries, their justifications and **all relevance judgments** (`eval_data/`)
 - the engine refactoring (`engine.py`), feature pipeline, models, training and evaluation (`ltr/`)
 - the GUI toggle, relevance badges and explanations (`app.py`, `style.css`)
+- the optional track (`bonus/`): Arabic search, diversity and session re-ranking, the **Arabic versions of the queries** and the simulated sessions
 - the Docker packaging, tests, README, report generator and report text, and demo script
 
 The numbers in the report were computed by running the code, not written by the assistant.
