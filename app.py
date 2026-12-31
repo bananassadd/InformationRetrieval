@@ -4,7 +4,7 @@ import time
 import streamlit as st
 
 import search_utils as su
-from bonus import arabic, rerank
+from bonus import arabic, images, rerank
 from engine import PHASE1_MODES, SearchEngine
 from ltr.features import STOPWORDS
 from ltr.ranker import LearnedRanker
@@ -35,6 +35,10 @@ engine, ranker = load_system()
 @st.cache_resource(show_spinner="Loading the Arabic translator...")
 def load_translator():
     return arabic.Translator()
+
+@st.cache_resource(show_spinner="Loading the picture search...")
+def load_figures():
+    return images.FigureSearch(engine.encoder, engine.links)
 
 @st.cache_data(show_spinner=False)
 def arabic_evaluation_queries():
@@ -104,10 +108,11 @@ if ranking == FUSION:
 top_k = 10
 
 # Optional re-rankers, off by default so that the fusion / learned comparison stays clean
-col_div, col_me = st.columns(2)
+col_div, col_me, col_fig = st.columns(3)
 use_diversity = col_div.toggle("Diversify results", help="Avoids showing near-identical papers (MMR re-ranking of the top 50).")
 use_session = col_me.toggle("Personalize from my session", help="Prefers papers close to your earlier searches and to papers "
                                                                "you marked 'More like this'. Nothing is stored after you close the page.")
+use_figures = images.available() and col_fig.toggle("Show figures", help="Also finds matching pictures (charts, diagrams, screenshots) inside the papers.")
 
 
 def like(d):
@@ -203,6 +208,20 @@ if query_input and (from_arabic or su.tokenize(query_input)):
         st.markdown(f"""<div class="truth-note">Evaluation query {info['id']} ({info['type']}).
         <b>{hits} of {len(ranked)}</b> results shown are relevant; sub-topics covered: {len({engine.sub_topics[d] for d in ranked if d in grades})}. The learned ranking here comes from the model trained
         without this query.</div>""", unsafe_allow_html=True)
+
+    # Picture search: an extra section, it does not change the ranking of the papers
+    if use_figures:
+        found = load_figures().search(qs.shown if qs.corrections else english_query)
+        with st.container(key="figures"):
+            st.markdown('<div class="truth-note"><b>Matching figures</b> from the papers, found by how they look (CLIP) and by '
+                        'their captions. The closest ones are always shown, even when none really fits.</div>', unsafe_allow_html=True)
+            for row in (found[:3], found[3:]):
+                for col, f in zip(st.columns(3), row):
+                    col.image(images.path(f["file"]))
+                    caption = f["caption"] if len(f["caption"]) <= 130 else f["caption"][:130].rsplit(" ", 1)[0] + " ..."
+                    source = html.escape(engine.titles[f["doc"]])
+                    col.markdown(f'<div class="figure-note">{html.escape(caption)}<br><a href="{engine.links[f["doc"]]}" '
+                                 f'target="_blank">{source}</a>, page {f["page"]}</div>', unsafe_allow_html=True)
 
     # Render result cards
     for rank, d in enumerate(ranked, 1):

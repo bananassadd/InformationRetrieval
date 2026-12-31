@@ -17,6 +17,8 @@ RUN python -c "from engine import SearchEngine; SearchEngine()"
 COPY bonus/ bonus/
 COPY ltr/__init__.py ltr/data.py ltr/features.py ltr/
 RUN python -c "from bonus.arabic import Translator; print(Translator().translate('\u0627\u0644\u062a\u0631\u062c\u0645\u0629'))"
+# CLIP for the picture search, pinned in bonus/images.py
+RUN python -c "from bonus.images import load_clip; print(load_clip().encode('bar chart').shape)"
 ENV HF_HUB_OFFLINE=1
 
 COPY . .

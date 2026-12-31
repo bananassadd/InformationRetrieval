@@ -23,4 +23,5 @@ Start with `docker compose up` and open http://localhost:8501. The green and ora
 - **Why translate Arabic instead of using multilingual embeddings?** We tested both: 0.813 against 0.518 nDCG@10. Translation keeps BM25 and all 21 features working.
 - **Where does Arabic search fail?** Single words. `الكلام` (speech) becomes "Talking." and P@10 falls from 1.0 to 0.3.
 - **Does diversity help?** Only a little, and not significantly. The learned top 10 already covers most sub-topics.
+- **How does picture search work?** CLIP turns pictures and words into comparable vectors, and the captions are compared with the dense model; the two rankings are fused. Precision@5 is 0.46. It fails when the corpus has no such picture (`map of the world`), because something is always shown.
 - **How was personalization tested without users?** With 28 simulated users. It gains 0.160 when the session matches the need and loses 0.061 when it does not, which is why it is a switch.

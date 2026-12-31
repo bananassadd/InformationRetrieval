@@ -24,3 +24,5 @@ python make_phase2_report.py
 **Metrics:** P@10, Recall@10, Recall@50, MAP (both grades count as relevant), nDCG@10 (gain 2^grade - 1).
 
 **Optional track:** `python -m bonus.evaluate` writes `eval_data/bonus_arabic.json`, `bonus_diversity.json` and `bonus_session.json`. It reuses the same judgments and held-out models. Arabic queries are in `eval_data/queries_ar.json`; simulated sessions are the `SESSIONS` table in `bonus/evaluate.py`.
+
+**Picture search:** 14 queries (`eval_data/queries_figures.json`) were fixed before any result was seen. The top 5 of the three methods were pooled, shuffled and judged without showing the method (`eval_data/qrels_figures.csv`, 165 judgments by the AI assistant). A figure is relevant when both its type and its topic fit. `python -m bonus.evaluate_images` writes `bonus_figures.json`.

@@ -224,9 +224,9 @@ assert DV["stats"]["alpha-nDCG"]["p"] > .05 and DV["stats"]["similarity"]["p"] <
 assert SE["stats"]["match"]["p"] < .05 and SE["stats"]["wrong"]["diff"] < 0
 assert dv[LAMBDA]["q18"]["P@10"] > dv[1.0]["q18"]["P@10"] and dv[LAMBDA]["q09"]["P@10"] < dv[1.0]["q09"]["P@10"]
 
-E += [P("9. Optional track: Arabic search, diversity and session personalization", H2),
-      P("Three of the four optional topics are built into the GUI. Multi-modal retrieval is not: our corpus stores text only. "
-        "Diversity and personalization are switches that are <b>off</b> by default, so nothing in sections 1 to 8 is affected by them."),
+E += [P("9. Optional track: Arabic, diversity, personalization and picture search", H2),
+      P("All four optional topics are built into the GUI. "
+        "Diversity, personalization and picture search are switches that are <b>off</b> by default, so nothing in sections 1 to 8 is affected by them."),
       P("9.1 Arabic queries over English papers", H3),
       P(f"An Arabic query is translated to English by a small neural model (OPUS-MT) and then takes the normal route. We translated {len(AR['ids'])} of the 20 queries into Arabic; "
         "the relevant papers stay the same, so the same judgments apply. The four acronym queries (MSA, KB, CRF, IR) are left out because they are written in Latin letters in Arabic text too."),
@@ -268,7 +268,22 @@ E += [tbl(rows, [2.9, 4.6, 5.2, 4.3], bold_rows=(list(se).index(BETA) + 1,)), Sp
       P(f"<b>It helps when the session fits, and hurts when it does not.</b> Averaged per query, a matching session adds {sg(SE['stats']['match'])}. When the user has moved on to another sub-topic, the old session changes it by {sg(SE['stats']['wrong'])}. "
         f"Larger weights look better in the first column but at least double the damage in the others, so we kept {BETA} and left the switch to the user. "
         "The simulation is optimistic: earlier searches name the sub-topic directly, and the target papers are defined by the same sub-topic labels."),
-      P("The weights 0.7 and 0.3 were set before the evaluation and not tuned on it.")]
+      P("The weights 0.7 and 0.3 were set before the evaluation and not tuned on it."),
+      P("9.4 Picture search (text to image)", H3)]
+FG = json.load(open("eval_data/bonus_figures.json", encoding="utf-8"))
+fq, fm, ft = {x["id"]: x for x in FG["queries"]}, FG["mean_precision"], FG["tests"]
+assert fq["f04"]["both"] == fq["f06"]["both"] == 1 and fq["f08"]["both"] == 0 and fq["f02"]["look"] == 1 > fq["f02"]["both"]
+assert min(t["p"] for t in ft.values()) > .05 and fm["both"] == max(fm.values())
+E += [P(f"We cut {FG['figures']} numbered figures out of the papers' PDFs by finding each caption and rendering the graphics next to it, which also catches figures drawn as vectors. "
+        "A query is compared with what a figure <b>looks</b> like (CLIP) and with its <b>caption</b> and paper title (the Phase 1 dense model); the two rankings are combined with reciprocal rank fusion."),
+      P(f"Table 12 - Precision@5 on {len(fq)} picture queries, fixed before seeing any result", SM)]
+rows = [["Method", "All queries", "'confusion matrix'", "'attention heatmap'", "'pie chart'", "'map of the world'"]]
+for m, label in (("caption", "Caption only"), ("look", "Look only (CLIP)"), ("both", "Both (in the GUI)")):
+    rows.append([label, f"{fm[m]:.3f}"] + [f"{fq[k][m]:.1f}" for k in ("f04", "f03", "f02", "f08")])
+E += [tbl(rows, [3.6, 2.1, 3.1, 3.2, 1.9, 3.1], bold_rows=(3,)), Spacer(1, 5),
+      P(f"<b>Result.</b> Using both is best on average, but with {len(fq)} queries the gain is <b>not significant</b> (p = {ft['both_vs_caption']['p']:.3f} against captions, {ft['both_vs_look']['p']:.3f} against looks). "
+        f"<b>Failures.</b> CLIP alone finds five pie charts, but their captions never say 'pie chart', so fusion drops to {fq['f02']['both']:.1f}. For 'map of the world' nothing fits, yet the closest figures are still shown. "
+        "Some figures are missed or cut with nearby text. The figures were judged by the AI assistant from shuffled results, without seeing which method found them.")]
 E += [P("10. Limitations", H2),
       P("- 20 queries is a small sample. The intervals in Table 4 are wide, and a 21st query could behave differently.<br/>"
         "- Relevance comes from one AI-assisted judge reading titles and abstracts (section 2).<br/>"

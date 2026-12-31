@@ -465,3 +465,16 @@ div[data-testid="stPills"] button[aria-checked="true"] * {
 .why-bar.minus { background-color: #C2410C; }
 .why-num { font-size: 0.85rem; font-variant-numeric: tabular-nums; text-align: right; color: #2D2025; }
 .why-foot { font-size: 0.8rem; color: #7A5361; margin-top: 0.4rem; }
+
+/* Picture search */
+.figure-note {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: #4A2F39;
+    margin-bottom: 1rem;
+}
+.st-key-figures img {
+    background: #FFFFFF;
+    border: 1px solid #E2A4B6;
+    border-radius: 8px;
+}

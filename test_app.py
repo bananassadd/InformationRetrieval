@@ -14,4 +14,15 @@ for query in ["question answering datasets", "twitter sentiment analysis", "ال
         # Markdown ends an HTML block at a blank line and then prints the remaining tags as text
         assert all(line.strip() for c in cards for line in c.strip().splitlines()), f"blank line in a card: {query}"
         print("PASS", ranking, "|", query.encode("ascii", "replace").decode())
+
+from bonus import images
+if images.available():
+    app.toggle[2].set_value(True)
+    for query in ["confusion matrix", "الترجمة الآلية", "confusoin matrix"]:
+        app.text_input[0].set_value(query).run()
+        assert not app.exception, app.exception
+        notes = [m.value for m in app.markdown if 'class="figure-note"' in m.value]
+        assert len(notes) == 6 and sum('class="result-card"' in m.value for m in app.markdown) == 10, (query, len(notes))
+        assert query == "الترجمة الآلية" or "onfusion" in notes[0], notes[0]
+        print("PASS figures |", query.encode("ascii", "replace").decode())
 print("\nALL TESTS PASSED")

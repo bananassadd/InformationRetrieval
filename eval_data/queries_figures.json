@@ -1,0 +1,16 @@
+[
+ {"id": "f01", "query": "bar chart comparing models"},
+ {"id": "f02", "query": "pie chart"},
+ {"id": "f03", "query": "attention heatmap"},
+ {"id": "f04", "query": "confusion matrix"},
+ {"id": "f05", "query": "transformer encoder decoder architecture"},
+ {"id": "f06", "query": "screenshot of an annotation tool"},
+ {"id": "f07", "query": "line graph of training loss"},
+ {"id": "f08", "query": "map of the world"},
+ {"id": "f09", "query": "parse tree of a sentence"},
+ {"id": "f10", "query": "word cloud"},
+ {"id": "f11", "query": "flowchart of a question answering system"},
+ {"id": "f12", "query": "LSTM network for named entity recognition"},
+ {"id": "f13", "query": "scatter plot of word embeddings"},
+ {"id": "f14", "query": "photo of people"}
+]

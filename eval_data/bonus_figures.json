@@ -1,0 +1,119 @@
+{
+ "figures": 1452,
+ "k": 5,
+ "mean_precision": {
+  "caption": 0.3286,
+  "look": 0.3857,
+  "both": 0.4571
+ },
+ "tests": {
+  "both_vs_caption": {
+   "difference": 0.1286,
+   "p": 0.1366
+  },
+  "both_vs_look": {
+   "difference": 0.0714,
+   "p": 0.5986
+  }
+ },
+ "queries": [
+  {
+   "id": "f01",
+   "query": "bar chart comparing models",
+   "caption": 0.2,
+   "look": 0.2,
+   "both": 0.4
+  },
+  {
+   "id": "f02",
+   "query": "pie chart",
+   "caption": 0.0,
+   "look": 1.0,
+   "both": 0.4
+  },
+  {
+   "id": "f03",
+   "query": "attention heatmap",
+   "caption": 0.4,
+   "look": 0.0,
+   "both": 0.8
+  },
+  {
+   "id": "f04",
+   "query": "confusion matrix",
+   "caption": 1.0,
+   "look": 1.0,
+   "both": 1.0
+  },
+  {
+   "id": "f05",
+   "query": "transformer encoder decoder architecture",
+   "caption": 0.0,
+   "look": 0.4,
+   "both": 0.0
+  },
+  {
+   "id": "f06",
+   "query": "screenshot of an annotation tool",
+   "caption": 0.6,
+   "look": 0.2,
+   "both": 1.0
+  },
+  {
+   "id": "f07",
+   "query": "line graph of training loss",
+   "caption": 0.2,
+   "look": 0.4,
+   "both": 0.2
+  },
+  {
+   "id": "f08",
+   "query": "map of the world",
+   "caption": 0.0,
+   "look": 0.0,
+   "both": 0.0
+  },
+  {
+   "id": "f09",
+   "query": "parse tree of a sentence",
+   "caption": 0.8,
+   "look": 0.4,
+   "both": 0.4
+  },
+  {
+   "id": "f10",
+   "query": "word cloud",
+   "caption": 0.0,
+   "look": 0.6,
+   "both": 0.6
+  },
+  {
+   "id": "f11",
+   "query": "flowchart of a question answering system",
+   "caption": 0.4,
+   "look": 0.4,
+   "both": 0.6
+  },
+  {
+   "id": "f12",
+   "query": "LSTM network for named entity recognition",
+   "caption": 0.6,
+   "look": 0.2,
+   "both": 0.4
+  },
+  {
+   "id": "f13",
+   "query": "scatter plot of word embeddings",
+   "caption": 0.4,
+   "look": 0.4,
+   "both": 0.6
+  },
+  {
+   "id": "f14",
+   "query": "photo of people",
+   "caption": 0.0,
+   "look": 0.2,
+   "both": 0.0
+  }
+ ]
+}

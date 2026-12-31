@@ -36,9 +36,12 @@ on some queries, mostly by trusting title matches too much. See [phase2_report.p
 | **Arabic search** (`bonus/arabic.py`) | Search `تحليل المشاعر في تويتر` | nDCG@10 0.813, against 0.877 for the same queries in English and 0.518 for a multilingual embedding model |
 | **Diversity** (`bonus/rerank.py`, MMR) | Search `litrature survay and reveiw papers`, turn on **Diversify results** | Results are less alike; the gain in sub-topic coverage is small and not significant |
 | **Session personalization** (`bonus/rerank.py`) | Search `text summarization`, then `speech`, turn on **Personalize from my session** | Helps when earlier searches match the need (+0.160 nDCG@10 for simulated users), hurts when they do not (-0.061) |
+| **Picture search** (`bonus/images.py`, CLIP + captions) | Search `confusion matrix` or `attention heatmap`, turn on **Show figures** | Precision@5 0.46 on 14 picture queries, against 0.33 for captions only and 0.39 for looks only; the differences are not significant |
 
-Both switches are off by default, so the fusion / learned comparison is not affected. Multi-modal retrieval is not included.
+All switches are off by default, so the fusion / learned comparison is not affected.
 Details and failures: section 9 of the report. To re-run, outside Docker: `python -m bonus.evaluate` (downloads a 470 MB comparison model).
+Picture search: `python download_pdfs.py` (30 min), `python -m bonus.figures`, `python -m bonus.images` rebuild `figures/`; `python -m bonus.evaluate_images` repeats the evaluation.
+The figures belong to the papers' authors; each one is shown with its caption and a link to its paper.
 Tests: `python test_ltr.py`, `python test_bonus.py`, `python test_app.py`.
 
 ## Retrain and re-evaluate

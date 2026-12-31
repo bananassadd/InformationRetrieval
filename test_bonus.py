@@ -1,6 +1,7 @@
 """Run with: python test_bonus.py   Checks the bonus track: Arabic queries, diversity and session re-ranking."""
 import json
 import math
+import os
 
 import numpy as np
 
@@ -47,4 +48,17 @@ s = r.score(e.analyse("speech"))[0]
 order = e.order(s)
 out = rerank.diversify(*[rerank.personalize(order, s, e.doc_emb, e.doc_emb[3])[0], s], e.doc_emb)[0]
 check("re-ranking loses and adds no paper", sorted(out) == sorted(order) and set(out[:10]) <= set(order[:rerank.POOL]))
+
+# picture search
+from bonus import images
+from bonus.figures import CAPTION
+check("captions are recognised", CAPTION.match("Figure 3: Model") and CAPTION.match("Fig. 2. Results") and not CAPTION.match("Figure 3 shows the model"))
+if images.available():
+    saved = json.load(open("eval_data/bonus_figures.json", encoding="utf-8"))
+    judged = {tuple(l.split(",")[:2]): int(l.split(",")[2]) for l in open("eval_data/qrels_figures.csv", encoding="utf-8").read().splitlines()[1:]}
+    f = images.FigureSearch(e.encoder, e.links)
+    check("every figure belongs to a paper and has a file", (f.table["doc"] >= 0).all() and all(os.path.exists(images.path(x)) for x in f.table["file"]))
+    for q in saved["queries"]:
+        assert math.isclose(sum(judged[q["id"], x["file"]] for x in f.search(q["query"], 5)) / 5, q["both"]), q
+    check("picture search reproduces the reported results", True)
 print("\nALL TESTS PASSED")

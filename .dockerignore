@@ -9,3 +9,5 @@ our_arxiv_corpus.csv
 *.docx
 *.png
 ai-logs
+
+pdfs
